@@ -1,0 +1,184 @@
+# AIGC Ultra Prompt — Multi-Model AI Video Prompt Cheat Sheet & Validator
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Models Covered](https://img.shields.io/badge/Models-6%20Flagship%20Generators-emerald)](data/models.json)
+[![Templates](https://img.shields.io/badge/Blueprints-30%20Templates%20%2F%2060%20Prompts-violet)](prompts/templates.md)
+[![Interactive Studio](https://img.shields.io/badge/Interactive%20Converter-prompts.aigcultra.com-orange)](https://prompts.aigcultra.com/converter)
+
+A curated, machine-readable prompt engineering cheat sheet, syntax comparison guide, and pre-flight cost validator for the 6 major AI video generators: **HappyWan (Wan 4.0)**, **FLUX 3.1 Video**, **Kling AI (2.6 / 3.0)**, **Google Veo 3.1**, **Seedance 2.0**, and **Hailuo AI (MiniMax 2.3 / H3)**.
+
+> **Interactive Browser Version (Free, No Login):** Visual 16:9 storyboard previews, live 6-model syntax converter, and take-cost estimator live at **[prompts.aigcultra.com](https://prompts.aigcultra.com)** (Converter: [prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter)).
+
+---
+
+## Why Pasting the Same Prompt Across Video Models Wastes Credits
+
+Most AI video rerolls happen because creators copy-paste one prompt verbatim across incompatible generators:
+
+1. **Duration Ceilings Diverge 5×**: A 35-second 3-act script works in **HappyWan (Wan 4.0)** (`2–45s`), gets truncated or rushed in **FLUX 3.1 Video** (`5–20s`), and completely collapses inside a 5–8s **Kling** or **Veo 3.1** shot.
+2. **Reference Asset Caps Differ Wildly**: **Wan 4.0** supports up to `70` omni-modal assets (`50 img / 10 vid / 10 aud`), **FLUX 3.1 Video** expects `1–8` mixed references, while **Veo 3.1** and **Hailuo** cap at `3`.
+3. **Native Audio Defaults Can Ruin Clean Takes**: **HappyWan**, **FLUX 3.1**, **Veo 3.1**, and **Seedance 2.0** synthesize audio by default — leaving the audio block blank often injects unwanted stock music. Conversely, **Kling** charges a `30–50%` API surcharge for optional sound, so leaving audio off during motion tests cuts iteration cost sharply.
+4. **Prompt Dialect Matters**: **Veo 3.1** responds to cinematographer structure + explicit `"no on-screen subtitles"`, **Hailuo** responds reliably to `[Bracket]` camera moves and 3-beat facial acting, while **FLUX 3.1** rewards dense physical material descriptions over vague cinematic buzzwords.
+
+---
+
+## 6-Model Constraint & Cost Matrix
+
+| Metric | HappyWan (Wan 4.0) | FLUX 3.1 Video | Kling AI (2.6 / 3.0) | Google Veo 3.1 | Seedance 2.0 | Hailuo AI (MiniMax) |
+|---|---|---|---|---|---|---|
+| **Vendor** | Alibaba | Black Forest Labs | Kuaishou | Google DeepMind | ByteDance | MiniMax |
+| **Single-Pass Duration** | `2 – 45s` | `5 – 20s` | `5 – 10s` | `4 – 8s` | `5 – 12s` | `6 – 10s` |
+| **Max Resolution** | `1080p` | `4K Ultra HD` | `1080p / 4K Pro` | `1080p / 4K` | `1080p` | `1080p` |
+| **Reference Cap** | `Up to 70` (50/10/10) | `1 – 8 mixed` | `Up to 4 + Keyframes` | `Up to 3 + Keyframes` | `1 – 4` | `1 – 3 Subject Ref` |
+| **Native Audio** | 30+ Lang Dialogue + SFX (On) | Synced SFX/Audio (On) | Optional (`+30–50%` cost) | Cinema Dialogue + Foley (On) | Beat-Aware SFX (On) | Optional / Dub-Friendly |
+| **Est. API Cost / sec** | `$0.04 – $0.12` | `$0.08 – $0.22` | `$0.05 – $0.20` | `$0.15 – $0.40` | `$0.05 – $0.12` | `$0.045 – $0.09` |
+| **Core Superpower** | 45s Story & Huge Casts | 4K Product & ~2.4× Speed | Real Physics & Keyframes | Film Lighting & Speech | 9:16 Transitions & Rhythm | Acting, 2D Drama & Value |
+| **Model Prompt Guide** | [Builder →](https://prompts.aigcultra.com/models/happywan-wan-4) | [Builder →](https://prompts.aigcultra.com/models/flux-3-1-video) | [Builder →](https://prompts.aigcultra.com/models/kling-ai-video) | [Builder →](https://prompts.aigcultra.com/models/google-veo-3-1) | [Builder →](https://prompts.aigcultra.com/models/seedance-2-0) | [Builder →](https://prompts.aigcultra.com/models/hailuo-minimax) |
+
+---
+
+## Quick Syntax Patterns (Copy-Paste Skeletons)
+
+See [guides/model-syntax-cheatsheet.md](guides/model-syntax-cheatsheet.md) for the **same scene translated across all 6 models** plus failure-mode fixes.
+
+### 1. HappyWan (Wan 4.0) — 6-Part Plain Sentences + Timed Beats
+```text
+Subject: [Who + @image1 wardrobe/identity].
+Setting: [Where + @image2 plate].
+Action & Beats: [0-12s] Beat 1. [12-24s] Beat 2. [24-35s] Beat 3.
+Camera: One continuous shot, no cuts, [exact camera trajectory].
+Audio: [Dry close-mic speech / language / "no background music" / specific foley].
+Look: [35mm lighting, textures, color grade].
+```
+
+### 2. FLUX 3.1 Video — Dense Surface Physics + Tight 1–8 Refs
+```text
+[Subject + @image1] in [minimalist setting]. [Concrete physical interaction: water refraction, fabric weight, compression].
+Camera & Framing: [100mm macro orbital slider / 9:16 gimbal] keeping exact logo/typography intact.
+Audio: [Clean synchronized physical foley, subtle room tone].
+[4K studio rim lighting, true material textures, 8s].
+```
+
+### 3. Kling AI (2.6 / 3.0) — One Physical Action Arc per 5–10s Clip
+```text
+[Subject @image1], [single clear physical action with weight & inertia], set in [environment].
+Camera motion: [explicit speed & trajectory, e.g. slow 35mm parallel tracking].
+Lighting & Physics: [motivated reflections, stable natural limb motion, realistic gravity].
+```
+*(Tip: keep native audio OFF during early motion checks to save ~30–50% on API credits.)*
+
+### 4. Google Veo 3.1 — Cinematographer Blocks + Subtitle Suppression
+```text
+[Cinematography] [Lens, shot scale, depth of field, aspect ratio].
+[Subject & Performance] [Actor + subtle physical acting cue].
+[Setting] [Grounded real-world location + motivated light].
+[Dialogue & Soundscape] [Layered acoustics + character says: "12–18 words max."].
+[Visual Grade] [Filmic lighting, clean cinematic frame, no on-screen subtitles or watermarks].
+```
+
+### 5. Seedance 2.0 — Explicit Transition Verbs + 9:16 Safe Zone
+```text
+[9:16 Dynamic Cut · 10s] [Subject @image1] in [Shot 1 setting]; at 3s [physical wipe/snap cue] triggers seamless whip-pan match-cut into [Shot 2 setting].
+Camera Choreography: [Snappy push-in -> hand-wipe whip-pan -> orbital reveal].
+Rhythmic Audio: [Swoosh transition SFX + beat drop].
+```
+
+### 6. Hailuo AI (MiniMax 2.3 / H3) — Bracket Camera + 3-Beat Micro-Acting
+```text
+[Push in] [Character @image1 with repeated outfit colors] in [setting].
+Character Acting: [Initial expression] -> [reaction beat] -> [punchline gesture].
+Art Direction: [Polished 2D cel animation / watercolor wash, consistent ink lines, zero 3D plastic shading].
+```
+
+---
+
+## 30 Production Prompt Blueprints (60 Examples)
+
+Full copy-ready prompts are available in **[prompts/templates.md](prompts/templates.md)** and machine-readable JSON in **[data/templates.json](data/templates.json)**.
+
+| # | Blueprint | Category | Primary Model | Interactive Builder |
+|---|---|---|---|---|
+| 1 | [45s Multi-Shot Story](prompts/templates.md#happywan-45s-multi-shot-story) | Long-Form Narrative | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/happywan-45s-multi-shot-story) |
+| 2 | [Native Audio & Dialogue](prompts/templates.md#happywan-native-audio-dialogue) | Audio-Visual Sync | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/happywan-native-audio-dialogue) |
+| 3 | [70-Ref Consistency](prompts/templates.md#wan-4-70-reference-character-consistency) | Character & World Lock | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/wan-4-70-reference-character-consistency) |
+| 4 | [4K Product Commercial](prompts/templates.md#flux-3-1-4k-product-commercial) | E-Commerce & Ads | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/flux-3-1-4k-product-commercial) |
+| 5 | [Fashion Virtual Try-On](prompts/templates.md#flux-3-1-virtual-try-on-fashion) | E-Commerce & Ads | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion) |
+| 6 | [New Year 2027 Viral](prompts/templates.md#new-year-2027-ai-video-prompts) | Seasonal Trend | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/new-year-2027-ai-video-prompts) |
+| 7 | [Pet Dance Meme](prompts/templates.md#tiktok-pet-dance-meme-prompts) | Viral Social Memes | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/tiktok-pet-dance-meme-prompts) |
+| 8 | [UGC Talking Ad](prompts/templates.md#ugc-ad-talking-creator-prompts) | E-Commerce & Ads | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/ugc-ad-talking-creator-prompts) |
+| 9 | [Lyria 4 Music Video](prompts/templates.md#lyria-4-music-video-sync-prompts) | Music & Audio Sync | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/lyria-4-music-video-sync-prompts) |
+| 10 | [Kling Action Physics](prompts/templates.md#kling-cinematic-action-physics) | Cinema & VFX | Kling AI | [Open →](https://prompts.aigcultra.com/templates/kling-cinematic-action-physics) |
+| 11 | [Veo 3.1 Dialogue](prompts/templates.md#veo-3-1-documentary-dialogue) | Cinema & Dialogue | Google Veo 3.1 | [Open →](https://prompts.aigcultra.com/templates/veo-3-1-documentary-dialogue) |
+| 12 | [Seedance 9:16 Hook](prompts/templates.md#seedance-tiktok-transition-hook) | Viral Social Memes | Seedance 2.0 | [Open →](https://prompts.aigcultra.com/templates/seedance-tiktok-transition-hook) |
+| 13 | [Hailuo 2D Animation](prompts/templates.md#hailuo-anime-character-drama) | Animation & Short Drama | Hailuo / MiniMax | [Open →](https://prompts.aigcultra.com/templates/hailuo-anime-character-drama) |
+| 14 | [Miniature Tilt-Shift](prompts/templates.md#miniature-tilt-shift-diorama) | Viral Visual Effects | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/miniature-tilt-shift-diorama) |
+| 15 | [SaaS & App Promo](prompts/templates.md#saas-app-promo-motion-video) | E-Commerce & Ads | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/saas-app-promo-motion-video) |
+| 16 | [ASMR Glass Fruit](prompts/templates.md#asmr-glass-fruit-slicing-prompts) | Viral Visual Effects | Google Veo 3.1 | [Open →](https://prompts.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts) |
+| 17 | [Real Estate Tour](prompts/templates.md#real-estate-luxury-walkthrough) | Architecture & Real Estate | Google Veo 3.1 | [Open →](https://prompts.aigcultra.com/templates/real-estate-luxury-walkthrough) |
+| 18 | [Gourmet Food Ad](prompts/templates.md#gourmet-food-commercial-slow-motion) | E-Commerce & Ads | Kling AI | [Open →](https://prompts.aigcultra.com/templates/gourmet-food-commercial-slow-motion) |
+| 19 | [Start/End Frame Morph](prompts/templates.md#kling-start-end-frame-morph) | Cinema & VFX | Kling AI | [Open →](https://prompts.aigcultra.com/templates/kling-start-end-frame-morph) |
+| 20 | [Luxury Car Commercial](prompts/templates.md#luxury-car-night-commercial) | Cinema & VFX | Kling AI | [Open →](https://prompts.aigcultra.com/templates/luxury-car-night-commercial) |
+| 21 | [Anime Cityscape](prompts/templates.md#cyberpunk-anime-cityscape-prompts) | Animation & Short Drama | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts) |
+| 22 | [AI Podcast Clip](prompts/templates.md#ai-podcast-clip-avatar-prompts) | Audio-Visual Sync | HappyWan / Wan 4.0 | [Open →](https://prompts.aigcultra.com/templates/ai-podcast-clip-avatar-prompts) |
+| 23 | [4K Unboxing POV](prompts/templates.md#ecommerce-unboxing-hands-pov) | E-Commerce & Ads | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/ecommerce-unboxing-hands-pov) |
+| 24 | [Jewelry & Watch Macro](prompts/templates.md#jewelry-macro-sparkle-commercial) | E-Commerce & Ads | FLUX 3.1 Video | [Open →](https://prompts.aigcultra.com/templates/jewelry-macro-sparkle-commercial) |
+| 25 | [Fitness Energy Reel](prompts/templates.md#seedance-fitness-energy-reel) | Viral Social Memes | Seedance 2.0 | [Open →](https://prompts.aigcultra.com/templates/seedance-fitness-energy-reel) |
+| 26 | [Fashion Outfit Swap](prompts/templates.md#seedance-fashion-outfit-swap) | E-Commerce & Ads | Seedance 2.0 | [Open →](https://prompts.aigcultra.com/templates/seedance-fashion-outfit-swap) |
+| 27 | [FPV Drone Flythrough](prompts/templates.md#seedance-travel-drone-fpv-flythrough) | Viral Visual Effects | Seedance 2.0 | [Open →](https://prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough) |
+| 28 | [3D Blind-Box Toy](prompts/templates.md#hailuo-3d-blind-box-toy-animation) | Animation & Short Drama | Hailuo / MiniMax | [Open →](https://prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation) |
+| 29 | [Comedy Pet Reaction](prompts/templates.md#hailuo-comedy-pet-reaction-skit) | Viral Social Memes | Hailuo / MiniMax | [Open →](https://prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit) |
+| 30 | [Sci-Fi Film Trailer](prompts/templates.md#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | [Open →](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
+
+---
+
+## Head-to-Head Model Decision Guides (11 Matchups)
+
+- **[HappyWan (Wan 4.0) vs FLUX 3.1 Video](https://prompts.aigcultra.com/compare/happywan-vs-flux-3-1-video)** — Dec 2026 Showdown
+- **[Kling AI (2.6 / 3.0) vs Google Veo 3.1](https://prompts.aigcultra.com/compare/kling-vs-google-veo-3-1)** — Cinema & Realism
+- **[Seedance 2.0 vs Hailuo AI (MiniMax)](https://prompts.aigcultra.com/compare/seedance-2-0-vs-hailuo-minimax)** — Viral Short-Form
+- **[HappyWan (Wan 4.0) vs Kling AI](https://prompts.aigcultra.com/compare/happywan-vs-kling-ai)** — Endurance vs Precision
+- **[FLUX 3.1 Video vs Google Veo 3.1](https://prompts.aigcultra.com/compare/flux-3-1-video-vs-google-veo-3-1)** — 4K Flagship Battle
+- **[Kling AI (2.6 / 3.0) vs FLUX 3.1 Video](https://prompts.aigcultra.com/compare/kling-vs-flux-3-1-video)** — Physics vs 4K Speed
+- **[Kling AI vs Hailuo AI (MiniMax)](https://prompts.aigcultra.com/compare/kling-vs-hailuo-minimax)** — Physics vs Margin
+- **[Kling AI vs Seedance 2.0](https://prompts.aigcultra.com/compare/kling-vs-seedance-2-0)** — Realism vs Rhythm
+- **[Google Veo 3.1 vs HappyWan (Wan 4.0)](https://prompts.aigcultra.com/compare/google-veo-3-1-vs-happywan-wan-4)** — Cinema vs Endurance
+- **[HappyWan (Wan 4.0) vs Hailuo AI (MiniMax)](https://prompts.aigcultra.com/compare/happywan-vs-hailuo-minimax)** — Long-Form vs Shorts
+- **[FLUX 3.1 Video vs Seedance 2.0](https://prompts.aigcultra.com/compare/flux-3-1-video-vs-seedance-2-0)** — 4K Ads vs Viral Hooks
+
+---
+
+## Local Pre-Flight Validator CLI (Zero Dependencies)
+
+Check clip duration, reference caps, native audio pitfalls, and 1× / 3× retry cost estimates directly in your terminal before calling any video API:
+
+```bash
+# Validate a single model plan
+node scripts/validate-prompt.mjs --model happywan --duration 35 --images 4 --videos 1 --audio-refs 1 --audio
+
+# Compare fit & estimated 3x-retry cost across all 6 models at once
+node scripts/validate-prompt.mjs --compare --duration 10 --images 3
+```
+
+---
+
+## Repository Structure
+
+```text
+├── README.md                          # Quick reference matrix & skeletons
+├── guides/
+│   └── model-syntax-cheatsheet.md     # Same scene rewritten across all 6 models + cost pitfalls
+├── prompts/
+│   └── templates.md                   # All 15 production blueprints (30 copy-paste prompts)
+├── data/
+│   ├── models.json                    # Machine-readable specs for all 6 models
+│   ├── templates.json                 # Structured 15-template dataset (presets + examples + tips)
+│   └── comparisons.json               # 5 head-to-head comparison datasets
+├── scripts/
+│   └── validate-prompt.mjs            # Zero-dependency Node.js pre-flight validator & cost table
+├── CONTRIBUTING.md
+└── LICENSE                            # MIT
+```
+
+## Contributing & License
+
+Pull requests for tested prompts, syntax discoveries, and updated model constraints are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Released under the [MIT License](LICENSE).
