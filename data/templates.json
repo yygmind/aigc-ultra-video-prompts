@@ -1365,7 +1365,7 @@
     "preset": {
       "model": "veo-3-1",
       "durationSec": 8,
-      "aspectRatio": "21:9",
+      "aspectRatio": "16:9",
       "continuousShot": true,
       "subject": "A lone explorer (@image1) in a weathered minimalist matte-white EVA spacesuit standing near the edge of a towering black obsidian cliff",
       "setting": "Vast misty alien canyon at twilight beneath an immense ringed gas giant and a colossal monolithic orbital ring suspended silently across the horizon",
@@ -1383,7 +1383,7 @@
         "label": "8s Orbital Ring Horizon Reveal Trailer Beat (Veo 3.1)",
         "model": "veo-3-1",
         "duration": "8s",
-        "prompt": "[Cinematography] Sweeping 35mm anamorphic IMAX crane rise starting behind the explorer's shoulder and ascending to unveil vast alien canyons (21:9). [Subject & Performance] Lone explorer (@image1) in a weathered matte spacesuit stands motionless on a black obsidian cliff ridge looking slowly upward. [Setting] Misty alien valley under an immense ringed gas giant and monolithic orbital ring at twilight. [Dialogue & Soundscape] Distant thin atmospheric wind, deep cinematic sub-bass swell, calm resonant voiceover: 'We searched the stars for a signal—until the sky answered back.' [Visual Grade] Volumetric teal and amber shafts, photorealistic blockbuster VFX, clean frame with no on-screen titles, subtitles, or watermarks."
+        "prompt": "[Cinematography] Sweeping 35mm anamorphic IMAX crane rise starting behind the explorer's shoulder and ascending to unveil vast alien canyons (16:9, framed for a widescreen crop). [Subject & Performance] Lone explorer (@image1) in a weathered matte spacesuit stands motionless on a black obsidian cliff ridge looking slowly upward. [Setting] Misty alien valley under an immense ringed gas giant and monolithic orbital ring at twilight. [Dialogue & Soundscape] Distant thin atmospheric wind, deep cinematic sub-bass swell, calm resonant voiceover: 'We searched the stars for a signal—until the sky answered back.' [Visual Grade] Volumetric teal and amber shafts, photorealistic blockbuster VFX, clean frame with no on-screen titles, subtitles, or watermarks."
       },
       {
         "label": "8s Underwater Bioluminescent Deep-Sea Teaser (Veo 3.1 Fast)",

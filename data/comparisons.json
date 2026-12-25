@@ -41,7 +41,7 @@
       },
       {
         "dimension": "Render Speed & Cost",
-        "aValue": "$0.04–$0.12/s · Moderate speed",
+        "aValue": "$0.20/s Intl 1080p · Moderate speed",
         "bValue": "$0.08–$0.22/s · ~2.4x faster",
         "winner": "FLUX 3.1 for rapid A/B; HappyWan for budget per second"
       }
@@ -78,7 +78,7 @@
       {
         "dimension": "Clip Duration Window",
         "aValue": "5 – 10 seconds",
-        "bValue": "4 – 8 seconds",
+        "bValue": "4, 6 or 8 seconds",
         "winner": "Kling allows slightly longer 10s action arcs"
       },
       {
@@ -232,7 +232,7 @@
       {
         "dimension": "Max Clip Length",
         "aValue": "5 – 20 seconds",
-        "bValue": "4 – 8 seconds",
+        "bValue": "4, 6 or 8 seconds",
         "winner": "FLUX 3.1 delivers 2.5× longer 4K shots"
       },
       {
@@ -437,7 +437,7 @@
     "rows": [
       {
         "dimension": "Single-Pass Duration",
-        "aValue": "4 – 8 seconds",
+        "aValue": "4, 6 or 8 seconds",
         "bValue": "2 – 45 seconds",
         "winner": "HappyWan shoots 5.6× longer unbroken scenes"
       },
@@ -456,7 +456,7 @@
       {
         "dimension": "Est. API Cost / sec",
         "aValue": "$0.15 (Fast) – $0.40 (Std)",
-        "bValue": "$0.04 – $0.12",
+        "bValue": "$0.20 Intl 1080p",
         "winner": "HappyWan cuts cost by ~65–75% per second"
       }
     ],
@@ -505,7 +505,7 @@
       },
       {
         "dimension": "Est. API Cost / sec",
-        "aValue": "$0.04 – $0.12",
+        "aValue": "$0.20 Intl 1080p",
         "bValue": "$0.045 – $0.09",
         "winner": "Both offer indie-friendly unit economics"
       }

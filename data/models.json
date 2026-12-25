@@ -28,8 +28,8 @@
     "audioSupport": "Native synchronized dialogue, ambient foley, and music across 30+ languages",
     "nativeAudioDefault": true,
     "estCostPerSecUsd": [
-      0.04,
-      0.12
+      0.2,
+      0.2
     ],
     "apiModelId": "alibaba/happywan-wan-4.0",
     "speedRating": "Moderate (long clips)",
@@ -222,7 +222,7 @@
     "defaultDurationSec": 8,
     "maxResolution": "1080p / 4K Cinema",
     "maxReferences": 3,
-    "referenceBreakdown": "Up to 3 ingredient/character/style reference images + first/last frame",
+    "referenceBreakdown": "Up to 3 asset reference images at 8s (standard)",
     "audioSupport": "Native studio-grade spoken dialogue, layered foley, and contextual ambient audio",
     "nativeAudioDefault": true,
     "estCostPerSecUsd": [
