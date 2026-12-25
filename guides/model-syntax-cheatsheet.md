@@ -34,7 +34,7 @@ A frosted amber glass serum bottle (@image1), hit from behind by a single sweepi
 ```
 - **Why this works**: Isolates ONE dramatic fluid physics arc for a 5-second clip and leaves audio off during motion tests (saving `~30–50%` on Kling API credits).
 
-### 4. Google Veo 3.1 — Cinematographer Blocks + Explicit Subtitle Guard (Best at 4–8s)
+### 4. Google Veo 3.1 — Cinematographer Blocks + Explicit Subtitle Guard (Best at 4, 6 or 8s)
 ```text
 [Cinematography] 100mm macro cinema lens on a motorized slider, shallow depth of field, slow orbital move (16:9).
 [Subject & Performance] Frosted amber glass skincare serum bottle (@image1) standing steady on wet basalt stone.
