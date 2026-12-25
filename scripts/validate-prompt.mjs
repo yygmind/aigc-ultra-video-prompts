@@ -21,7 +21,8 @@ function parseArgs(argv) {
   const args = {
     model: "happywan",
     duration: 8,
-    images: 1,
+    images: 0,
+    aspect: "16:9",
     videos: 0,
     audioRefs: 0,
     audio: false,
@@ -34,6 +35,7 @@ function parseArgs(argv) {
     else if (a === "--compare") args.compare = true;
     else if (a === "--audio") args.audio = true;
     else if (a === "--model" && argv[i + 1]) args.model = argv[++i];
+    else if (a === "--aspect" && argv[i + 1]) args.aspect = argv[++i];
     else if (a === "--duration" && argv[i + 1]) args.duration = Number(argv[++i]);
     else if (a === "--images" && argv[i + 1]) args.images = Number(argv[++i]);
     else if (a === "--videos" && argv[i + 1]) args.videos = Number(argv[++i]);
@@ -52,6 +54,11 @@ function checkModel(spec, args) {
   const [minD, maxD] = spec.durationRangeSec;
   const [lowRate, highRate] = spec.estCostPerSecUsd;
 
+  const veo = spec.id === "veo-3-1";
+  const durations = args.images > 0 ? [8] : [4, 6, 8];
+  if (veo && !durations.includes(args.duration)) issues.push("[ERROR] Veo 3.1 standard accepts " + durations.join(", ") + " seconds with these inputs.");
+  if (veo && !["9:16", "16:9"].includes(args.aspect)) issues.push("[ERROR] Veo 3.1 supports 16:9 or 9:16.");
+  if (veo && (args.videos || args.audioRefs)) issues.push("[ERROR] Veo asset mode accepts only image references.");
   if (args.duration < minD || args.duration > maxD) {
     issues.push(
       `[ERROR] Duration ${args.duration}s is outside ${spec.shortName}'s ${minD}–${maxD}s range.`
@@ -83,7 +90,7 @@ function checkModel(spec, args) {
     );
   }
 
-  const effDur = Math.min(Math.max(args.duration, minD), maxD);
+  const effDur = veo ? (durations.find(n => n >= args.duration) ?? 8) : Math.min(Math.max(args.duration, minD), maxD);
   const low1x = effDur * lowRate;
   const high1x = effDur * highRate;
   const low3x = low1x * 3;
@@ -93,23 +100,27 @@ function checkModel(spec, args) {
     spec,
     totalRefs,
     effDur,
-    singleTake: `${formatUsd(low1x)}–${formatUsd(high1x)}`,
-    retry3x: `${formatUsd(low3x)}–${formatUsd(high3x)}`,
-    fitsDuration: args.duration >= minD && args.duration <= maxD,
-    fitsRefs: totalRefs <= spec.maxReferences,
+    singleTake: low1x === high1x ? formatUsd(low1x) : `${formatUsd(low1x)}–${formatUsd(high1x)}`,
+    retry3x: low3x === high3x ? formatUsd(low3x) : `${formatUsd(low3x)}–${formatUsd(high3x)}`,
+    fitsDuration: args.duration === effDur,
+    fitsRefs: totalRefs <= spec.maxReferences && !(veo && (args.videos || args.audioRefs)),
     issues,
   };
 }
 
 const args = parseArgs(process.argv.slice(2));
+if (![args.duration, args.images, args.videos, args.audioRefs].every(n => Number.isInteger(n) && n >= 0) || args.duration === 0) {
+  console.error("Expected a positive whole duration and nonnegative whole reference counts.");
+  process.exit(2);
+}
 if (args.help) {
   console.log(`
 AIGC Ultra Prompt — Pre-Flight Validator
 Interactive studio: https://prompts.aigcultra.com/converter
 
 Usage:
-  node scripts/validate-prompt.mjs --model <id> --duration <sec> [--images N] [--videos N] [--audio-refs N] [--audio]
-  node scripts/validate-prompt.mjs --compare --duration <sec> [--images N]
+  node scripts/validate-prompt.mjs --model <id> --duration <sec> [--aspect 16:9] [--images N] [--videos N] [--audio-refs N] [--audio]
+  node scripts/validate-prompt.mjs --compare --duration <sec> [--aspect 16:9] [--images N]
 
 Available model IDs:
   ${models.map((m) => `${m.id.padEnd(11)} (${m.name})`).join("\n  ")}
@@ -126,7 +137,7 @@ if (args.compare) {
       "Fits Dur".padEnd(11) +
       "Fits Refs".padEnd(11) +
       "1x Take".padEnd(15) +
-      "3x Retry Est."
+      "3 Takes Est."
   );
   console.log("-".repeat(74));
   for (const m of models) {
@@ -136,7 +147,7 @@ if (args.compare) {
         (r.fitsDuration ? "PASS" : `CLAMP(${r.effDur}s)`).padEnd(11) +
         (r.fitsRefs ? "PASS" : `OVER(${m.maxReferences})`).padEnd(11) +
         r.singleTake.padEnd(15) +
-        r.retry3x
+        r.retry3x + (r.issues.some(i => i.startsWith("[ERROR]")) ? "  CHECK SETTINGS" : "")
     );
   }
   console.log("\nInteractive 6-model converter: https://prompts.aigcultra.com/converter\n");
@@ -153,10 +164,10 @@ if (!spec) {
 
 const res = checkModel(spec, args);
 console.log(`\n=== ${spec.name} Pre-Flight Report ===`);
-console.log(`Duration:    ${args.duration}s (allowed: ${spec.durationRangeSec[0]}–${spec.durationRangeSec[1]}s)`);
+console.log(`Duration:    ${args.duration}s (allowed: ${spec.id === "veo-3-1" ? (args.images ? "8" : "4, 6 or 8") : spec.durationRangeSec.join("–")}s)`);
 console.log(`References:  ${res.totalRefs}/${spec.maxReferences} (${args.images} img, ${args.videos} vid, ${args.audioRefs} aud)`);
 console.log(`Resolution:  ${spec.maxResolution}`);
-console.log(`1x Take Est: ${res.singleTake}  |  3x Retry Est: ${res.retry3x}`);
+console.log(`1x Take Est: ${res.singleTake}  |  3 Takes Est: ${res.retry3x}`);
 console.log(`Builder URL: https://prompts.aigcultra.com/models/${spec.slug}`);
 console.log("");
 if (res.issues.length === 0) {
