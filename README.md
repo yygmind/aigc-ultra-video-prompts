@@ -1,5 +1,9 @@
 # AIGC Ultra Prompt — Multi-Model AI Video Prompt Cheat Sheet & Validator
 
+[Watch 27 videos for 9 prompts](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v1) · Compare Veo 3.1, Seedance 1 Pro and Wan 2.1 with the prompt held constant. These separate, credited Rapidata clips illustrate model behavior. The 60 examples below are editable templates.
+
+For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate), use 16:9 or 9:16 and 4, 6 or 8 seconds. Asset reference images require 8 seconds. The HappyWan estimate uses [Alibaba Cloud International 1080p](https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885) at $0.20 per output second, excluding video inputs. Other prices are planning examples.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Models Covered](https://img.shields.io/badge/Models-6%20Flagship%20Generators-emerald)](data/models.json)
 [![Templates](https://img.shields.io/badge/Blueprints-30%20Templates%20%2F%2060%20Prompts-violet)](prompts/templates.md)
@@ -27,11 +31,11 @@ Most AI video rerolls happen because creators copy-paste one prompt verbatim acr
 | Metric | HappyWan (Wan 4.0) | FLUX 3.1 Video | Kling AI (2.6 / 3.0) | Google Veo 3.1 | Seedance 2.0 | Hailuo AI (MiniMax) |
 |---|---|---|---|---|---|---|
 | **Vendor** | Alibaba | Black Forest Labs | Kuaishou | Google DeepMind | ByteDance | MiniMax |
-| **Single-Pass Duration** | `2 – 45s` | `5 – 20s` | `5 – 10s` | `4 – 8s` | `5 – 12s` | `6 – 10s` |
+| **Single-Pass Duration** | `2 – 45s` | `5 – 20s` | `5 – 10s` | `4, 6 or 8s` | `5 – 12s` | `6 – 10s` |
 | **Max Resolution** | `1080p` | `4K Ultra HD` | `1080p / 4K Pro` | `1080p / 4K` | `1080p` | `1080p` |
-| **Reference Cap** | `Up to 70` (50/10/10) | `1 – 8 mixed` | `Up to 4 + Keyframes` | `Up to 3 + Keyframes` | `1 – 4` | `1 – 3 Subject Ref` |
+| **Reference Cap** | `Up to 70` (50/10/10) | `1 – 8 mixed` | `Up to 4 + Keyframes` | `Up to 3 asset images at 8s` | `1 – 4` | `1 – 3 Subject Ref` |
 | **Native Audio** | 30+ Lang Dialogue + SFX (On) | Synced SFX/Audio (On) | Optional (`+30–50%` cost) | Cinema Dialogue + Foley (On) | Beat-Aware SFX (On) | Optional / Dub-Friendly |
-| **Est. API Cost / sec** | `$0.04 – $0.12` | `$0.08 – $0.22` | `$0.05 – $0.20` | `$0.15 – $0.40` | `$0.05 – $0.12` | `$0.045 – $0.09` |
+| **Est. API Cost / sec** | `$0.20 Intl 1080p` | `$0.08 – $0.22` | `$0.05 – $0.20` | `$0.15 – $0.40` | `$0.05 – $0.12` | `$0.045 – $0.09` |
 | **Core Superpower** | 45s Story & Huge Casts | 4K Product & ~2.4× Speed | Real Physics & Keyframes | Film Lighting & Speech | 9:16 Transitions & Rhythm | Acting, 2D Drama & Value |
 | **Model Prompt Guide** | [Builder →](https://prompts.aigcultra.com/models/happywan-wan-4) | [Builder →](https://prompts.aigcultra.com/models/flux-3-1-video) | [Builder →](https://prompts.aigcultra.com/models/kling-ai-video) | [Builder →](https://prompts.aigcultra.com/models/google-veo-3-1) | [Builder →](https://prompts.aigcultra.com/models/seedance-2-0) | [Builder →](https://prompts.aigcultra.com/models/hailuo-minimax) |
 
@@ -149,13 +153,13 @@ Full copy-ready prompts are available in **[prompts/templates.md](prompts/templa
 
 ## Local Pre-Flight Validator CLI (Zero Dependencies)
 
-Check clip duration, reference caps, native audio pitfalls, and 1× / 3× retry cost estimates directly in your terminal before calling any video API:
+Check clip duration, reference caps, native audio pitfalls, and one-take and three-take cost estimates directly in your terminal before calling any video API:
 
 ```bash
 # Validate a single model plan
 node scripts/validate-prompt.mjs --model happywan --duration 35 --images 4 --videos 1 --audio-refs 1 --audio
 
-# Compare fit & estimated 3x-retry cost across all 6 models at once
+# Compare fit & estimated three-take cost across all 6 models at once
 node scripts/validate-prompt.mjs --compare --duration 10 --images 3
 ```
 
