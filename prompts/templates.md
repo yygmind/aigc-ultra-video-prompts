@@ -36,7 +36,7 @@
 | 27 | [FPV Drone Flythrough](#seedance-travel-drone-fpv-flythrough) | Viral Visual Effects | Seedance 2.0 | 10s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough) |
 | 28 | [3D Blind-Box Toy](#hailuo-3d-blind-box-toy-animation) | Animation & Short Drama | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation) |
 | 29 | [Comedy Pet Reaction](#hailuo-comedy-pet-reaction-skit) | Viral Social Memes | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit) |
-| 30 | [Sci-Fi Film Trailer](#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | 8s (21:9) | [Open Builder](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
+| 30 | [Sci-Fi Film Trailer](#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
 
 ---
 
@@ -799,7 +799,7 @@ Sequence crisp comedic timing — calm stare, wide-eyed shock, slow deadpan look
 <a id="veo-3-1-sci-fi-movie-trailer"></a>
 ## 30. Google Veo 3.1 Sci-Fi Movie Trailer & Voiceover Prompts
 
-- **Category**: Cinema & Dialogue · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `21:9`, `1 img / 0 vid / 0 aud`
+- **Category**: Cinema & Dialogue · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
 - **Interactive Builder**: [prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer)
 
 Combine monumental planetary architecture, dramatic anamorphic lighting, and crisp under-15-word trailer narration to build Hollywood-grade concept teasers.
@@ -807,7 +807,7 @@ Combine monumental planetary architecture, dramatic anamorphic lighting, and cri
 ### 8s Orbital Ring Horizon Reveal Trailer Beat (Veo 3.1) (Google Veo 3.1 · 8s)
 
 ```text
-[Cinematography] Sweeping 35mm anamorphic IMAX crane rise starting behind the explorer's shoulder and ascending to unveil vast alien canyons (21:9). [Subject & Performance] Lone explorer (@image1) in a weathered matte spacesuit stands motionless on a black obsidian cliff ridge looking slowly upward. [Setting] Misty alien valley under an immense ringed gas giant and monolithic orbital ring at twilight. [Dialogue & Soundscape] Distant thin atmospheric wind, deep cinematic sub-bass swell, calm resonant voiceover: 'We searched the stars for a signal—until the sky answered back.' [Visual Grade] Volumetric teal and amber shafts, photorealistic blockbuster VFX, clean frame with no on-screen titles, subtitles, or watermarks.
+[Cinematography] Sweeping 35mm anamorphic IMAX crane rise starting behind the explorer's shoulder and ascending to unveil vast alien canyons (16:9, framed for a widescreen crop). [Subject & Performance] Lone explorer (@image1) in a weathered matte spacesuit stands motionless on a black obsidian cliff ridge looking slowly upward. [Setting] Misty alien valley under an immense ringed gas giant and monolithic orbital ring at twilight. [Dialogue & Soundscape] Distant thin atmospheric wind, deep cinematic sub-bass swell, calm resonant voiceover: 'We searched the stars for a signal—until the sky answered back.' [Visual Grade] Volumetric teal and amber shafts, photorealistic blockbuster VFX, clean frame with no on-screen titles, subtitles, or watermarks.
 ```
 
 ### 8s Underwater Bioluminescent Deep-Sea Teaser (Veo 3.1 Fast) (Google Veo 3.1 · 8s)
