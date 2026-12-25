@@ -1,6 +1,15 @@
 # AIGC Ultra Prompt — Multi-Model AI Video Prompt Cheat Sheet & Validator
 
-[Watch 27 videos for 9 prompts](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v1) · Compare Veo 3.1, Seedance 1 Pro and Wan 2.1 with the prompt held constant. These separate, credited Rapidata clips illustrate model behavior. The 60 examples below are editable templates.
+[Explore 100 videos from 8 model versions](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2) · [Browse the clip index](gallery.csv)
+
+The gallery pairs 56 original prompts with real outputs. For 29 prompts, choose **Compare all** to see how different models handled the same words.
+
+| Open a comparison | Models | What to watch |
+| --- | --- | --- |
+| [Latte art](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2#latte) | Veo 3.1, Seedance 1 Pro, Wan 2.1 | Does the milk stream stay connected to the pattern as the camera moves? |
+| [Red silk at dawn](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2#silk-veo3) | Veo 3, HunyuanVideo, Luma Ray 2 | Follow the hem of the dress through the turn and check its reflection. |
+
+Group rows by `scene_id` to compare clips. Each `view_prompt` link opens the matching video and its copyable prompt. The index preserves Rapidata’s prompt text and adds scene labels, viewing links and original file checksums. Each row links to its pinned source. [Apache 2.0](Apache-2.0.txt) applies to the Rapidata material. [Load the gallery as a dataset](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts). The 60 editable templates below are a separate collection.
 
 For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate), use 16:9 or 9:16 and 4, 6 or 8 seconds. Asset reference images require 8 seconds. The HappyWan estimate uses [Alibaba Cloud International 1080p](https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885) at $0.20 per output second, excluding video inputs. Other prices are planning examples.
 
