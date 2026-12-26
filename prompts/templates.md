@@ -1,42 +1,42 @@
 # 30 Production-Ready AI Video Prompt Blueprints (60 Copy-Paste Examples)
 
-> Every blueprint below is synced with the interactive builder and visual 16:9 storyboard previews on [AIGC Ultra Prompt](https://prompts.aigcultra.com).
-> Need to port any prompt below into another video generator? Use the free [6-Model Prompt Converter](https://prompts.aigcultra.com/converter).
+> Every blueprint below is synced with the interactive builder and visual 16:9 storyboard previews on [AIGC Ultra Prompt](https://prompt.aigcultra.com).
+> Need to port any prompt below into another video generator? Use the free [6-Model Prompt Converter](https://prompt.aigcultra.com/converter).
 
 ## Index
 
 | # | Blueprint | Category | Primary Model | Default Length | Interactive Studio |
 |---|---|---|---|---|---|
-| 1 | [45s Multi-Shot Story](#happywan-45s-multi-shot-story) | Long-Form Narrative | HappyWan / Wan 4.0 | 35s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/happywan-45s-multi-shot-story) |
-| 2 | [Native Audio & Dialogue](#happywan-native-audio-dialogue) | Audio-Visual Sync | HappyWan / Wan 4.0 | 12s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/happywan-native-audio-dialogue) |
-| 3 | [70-Ref Consistency](#wan-4-70-reference-character-consistency) | Character & World Lock | HappyWan / Wan 4.0 | 20s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/wan-4-70-reference-character-consistency) |
-| 4 | [4K Product Commercial](#flux-3-1-4k-product-commercial) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/flux-3-1-4k-product-commercial) |
-| 5 | [Fashion Virtual Try-On](#flux-3-1-virtual-try-on-fashion) | E-Commerce & Ads | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion) |
-| 6 | [New Year 2027 Viral](#new-year-2027-ai-video-prompts) | Seasonal Trend | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/new-year-2027-ai-video-prompts) |
-| 7 | [Pet Dance Meme](#tiktok-pet-dance-meme-prompts) | Viral Social Memes | HappyWan / Wan 4.0 | 10s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/tiktok-pet-dance-meme-prompts) |
-| 8 | [UGC Talking Ad](#ugc-ad-talking-creator-prompts) | E-Commerce & Ads | HappyWan / Wan 4.0 | 18s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/ugc-ad-talking-creator-prompts) |
-| 9 | [Lyria 4 Music Video](#lyria-4-music-video-sync-prompts) | Music & Audio Sync | HappyWan / Wan 4.0 | 30s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/lyria-4-music-video-sync-prompts) |
-| 10 | [Kling Action Physics](#kling-cinematic-action-physics) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/kling-cinematic-action-physics) |
-| 11 | [Veo 3.1 Dialogue](#veo-3-1-documentary-dialogue) | Cinema & Dialogue | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/veo-3-1-documentary-dialogue) |
-| 12 | [Seedance 9:16 Hook](#seedance-tiktok-transition-hook) | Viral Social Memes | Seedance 2.0 | 10s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/seedance-tiktok-transition-hook) |
-| 13 | [Hailuo 2D Animation](#hailuo-anime-character-drama) | Animation & Short Drama | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/hailuo-anime-character-drama) |
-| 14 | [Miniature Tilt-Shift](#miniature-tilt-shift-diorama) | Viral Visual Effects | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/miniature-tilt-shift-diorama) |
-| 15 | [SaaS & App Promo](#saas-app-promo-motion-video) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/saas-app-promo-motion-video) |
-| 16 | [ASMR Glass Fruit](#asmr-glass-fruit-slicing-prompts) | Viral Visual Effects | Google Veo 3.1 | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts) |
-| 17 | [Real Estate Tour](#real-estate-luxury-walkthrough) | Architecture & Real Estate | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/real-estate-luxury-walkthrough) |
-| 18 | [Gourmet Food Ad](#gourmet-food-commercial-slow-motion) | E-Commerce & Ads | Kling AI | 5s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/gourmet-food-commercial-slow-motion) |
-| 19 | [Start/End Frame Morph](#kling-start-end-frame-morph) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/kling-start-end-frame-morph) |
-| 20 | [Luxury Car Commercial](#luxury-car-night-commercial) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/luxury-car-night-commercial) |
-| 21 | [Anime Cityscape](#cyberpunk-anime-cityscape-prompts) | Animation & Short Drama | HappyWan / Wan 4.0 | 20s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts) |
-| 22 | [AI Podcast Clip](#ai-podcast-clip-avatar-prompts) | Audio-Visual Sync | HappyWan / Wan 4.0 | 25s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/ai-podcast-clip-avatar-prompts) |
-| 23 | [4K Unboxing POV](#ecommerce-unboxing-hands-pov) | E-Commerce & Ads | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/ecommerce-unboxing-hands-pov) |
-| 24 | [Jewelry & Watch Macro](#jewelry-macro-sparkle-commercial) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/jewelry-macro-sparkle-commercial) |
-| 25 | [Fitness Energy Reel](#seedance-fitness-energy-reel) | Viral Social Memes | Seedance 2.0 | 8s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/seedance-fitness-energy-reel) |
-| 26 | [Fashion Outfit Swap](#seedance-fashion-outfit-swap) | E-Commerce & Ads | Seedance 2.0 | 10s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/seedance-fashion-outfit-swap) |
-| 27 | [FPV Drone Flythrough](#seedance-travel-drone-fpv-flythrough) | Viral Visual Effects | Seedance 2.0 | 10s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough) |
-| 28 | [3D Blind-Box Toy](#hailuo-3d-blind-box-toy-animation) | Animation & Short Drama | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation) |
-| 29 | [Comedy Pet Reaction](#hailuo-comedy-pet-reaction-skit) | Viral Social Memes | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit) |
-| 30 | [Sci-Fi Film Trailer](#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
+| 1 | [45s Multi-Shot Story](#happywan-45s-multi-shot-story) | Long-Form Narrative | HappyWan / Wan 4.0 | 35s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/happywan-45s-multi-shot-story) |
+| 2 | [Native Audio & Dialogue](#happywan-native-audio-dialogue) | Audio-Visual Sync | HappyWan / Wan 4.0 | 12s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/happywan-native-audio-dialogue) |
+| 3 | [70-Ref Consistency](#wan-4-70-reference-character-consistency) | Character & World Lock | HappyWan / Wan 4.0 | 20s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/wan-4-70-reference-character-consistency) |
+| 4 | [4K Product Commercial](#flux-3-1-4k-product-commercial) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/flux-3-1-4k-product-commercial) |
+| 5 | [Fashion Virtual Try-On](#flux-3-1-virtual-try-on-fashion) | E-Commerce & Ads | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion) |
+| 6 | [New Year 2027 Viral](#new-year-2027-ai-video-prompts) | Seasonal Trend | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/new-year-2027-ai-video-prompts) |
+| 7 | [Pet Dance Meme](#tiktok-pet-dance-meme-prompts) | Viral Social Memes | HappyWan / Wan 4.0 | 10s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/tiktok-pet-dance-meme-prompts) |
+| 8 | [UGC Talking Ad](#ugc-ad-talking-creator-prompts) | E-Commerce & Ads | HappyWan / Wan 4.0 | 18s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/ugc-ad-talking-creator-prompts) |
+| 9 | [Lyria 4 Music Video](#lyria-4-music-video-sync-prompts) | Music & Audio Sync | HappyWan / Wan 4.0 | 30s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/lyria-4-music-video-sync-prompts) |
+| 10 | [Kling Action Physics](#kling-cinematic-action-physics) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/kling-cinematic-action-physics) |
+| 11 | [Veo 3.1 Dialogue](#veo-3-1-documentary-dialogue) | Cinema & Dialogue | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/veo-3-1-documentary-dialogue) |
+| 12 | [Seedance 9:16 Hook](#seedance-tiktok-transition-hook) | Viral Social Memes | Seedance 2.0 | 10s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/seedance-tiktok-transition-hook) |
+| 13 | [Hailuo 2D Animation](#hailuo-anime-character-drama) | Animation & Short Drama | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/hailuo-anime-character-drama) |
+| 14 | [Miniature Tilt-Shift](#miniature-tilt-shift-diorama) | Viral Visual Effects | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/miniature-tilt-shift-diorama) |
+| 15 | [SaaS & App Promo](#saas-app-promo-motion-video) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/saas-app-promo-motion-video) |
+| 16 | [ASMR Glass Fruit](#asmr-glass-fruit-slicing-prompts) | Viral Visual Effects | Google Veo 3.1 | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts) |
+| 17 | [Real Estate Tour](#real-estate-luxury-walkthrough) | Architecture & Real Estate | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/real-estate-luxury-walkthrough) |
+| 18 | [Gourmet Food Ad](#gourmet-food-commercial-slow-motion) | E-Commerce & Ads | Kling AI | 5s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/gourmet-food-commercial-slow-motion) |
+| 19 | [Start/End Frame Morph](#kling-start-end-frame-morph) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/kling-start-end-frame-morph) |
+| 20 | [Luxury Car Commercial](#luxury-car-night-commercial) | Cinema & VFX | Kling AI | 5s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/luxury-car-night-commercial) |
+| 21 | [Anime Cityscape](#cyberpunk-anime-cityscape-prompts) | Animation & Short Drama | HappyWan / Wan 4.0 | 20s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts) |
+| 22 | [AI Podcast Clip](#ai-podcast-clip-avatar-prompts) | Audio-Visual Sync | HappyWan / Wan 4.0 | 25s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/ai-podcast-clip-avatar-prompts) |
+| 23 | [4K Unboxing POV](#ecommerce-unboxing-hands-pov) | E-Commerce & Ads | FLUX 3.1 Video | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/ecommerce-unboxing-hands-pov) |
+| 24 | [Jewelry & Watch Macro](#jewelry-macro-sparkle-commercial) | E-Commerce & Ads | FLUX 3.1 Video | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/jewelry-macro-sparkle-commercial) |
+| 25 | [Fitness Energy Reel](#seedance-fitness-energy-reel) | Viral Social Memes | Seedance 2.0 | 8s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/seedance-fitness-energy-reel) |
+| 26 | [Fashion Outfit Swap](#seedance-fashion-outfit-swap) | E-Commerce & Ads | Seedance 2.0 | 10s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/seedance-fashion-outfit-swap) |
+| 27 | [FPV Drone Flythrough](#seedance-travel-drone-fpv-flythrough) | Viral Visual Effects | Seedance 2.0 | 10s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough) |
+| 28 | [3D Blind-Box Toy](#hailuo-3d-blind-box-toy-animation) | Animation & Short Drama | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation) |
+| 29 | [Comedy Pet Reaction](#hailuo-comedy-pet-reaction-skit) | Viral Social Memes | Hailuo / MiniMax | 6s (9:16) | [Open Builder](https://prompt.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit) |
+| 30 | [Sci-Fi Film Trailer](#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | 8s (16:9) | [Open Builder](https://prompt.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
 
 ---
 
@@ -44,7 +44,7 @@
 ## 1. HappyWan (Wan 4.0) 45s Multi-Shot Story Prompt Builder
 
 - **Category**: Long-Form Narrative · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `35s`, `16:9`, `4 img / 1 vid / 1 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/happywan-45s-multi-shot-story](https://prompts.aigcultra.com/templates/happywan-45s-multi-shot-story)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/happywan-45s-multi-shot-story](https://prompt.aigcultra.com/templates/happywan-45s-multi-shot-story)
 
 Structure 3-act micro-films (0–15s, 15–30s, 30–45s) so HappyWan holds character identity, props, and lighting across a full 45-second single pass.
 
@@ -71,7 +71,7 @@ Subject: A young barista (@image1) wearing a canvas apron. Setting: Rainy Tokyo 
 ## 2. HappyWan Native Audio & 30-Language Dialogue Prompt Guide
 
 - **Category**: Audio-Visual Sync · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `12s`, `9:16`, `2 img / 0 vid / 1 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/happywan-native-audio-dialogue](https://prompts.aigcultra.com/templates/happywan-native-audio-dialogue)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/happywan-native-audio-dialogue](https://prompt.aigcultra.com/templates/happywan-native-audio-dialogue)
 
 Separate spoken dialogue, vocal emotion, and background room tone so your HappyWan characters speak cleanly without music drowning out the voice.
 
@@ -98,7 +98,7 @@ Subject: A cheerful street interviewer (@image1) holding a tiny clip-on mic next
 ## 3. Wan 4.0 Multi-Reference (Up to 70 Assets) Consistency Planner
 
 - **Category**: Character & World Lock · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `20s`, `16:9`, `7 img / 1 vid / 2 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/wan-4-70-reference-character-consistency](https://prompts.aigcultra.com/templates/wan-4-70-reference-character-consistency)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/wan-4-70-reference-character-consistency](https://prompt.aigcultra.com/templates/wan-4-70-reference-character-consistency)
 
 Avoid reference soup when attaching multiple cast portraits, wardrobe angles, scene plates, and voice clips in HappyWan (Wan 4.0).
 
@@ -124,7 +124,7 @@ Subject: Brand mascot orange fox (@image1 front, @image2 side turnaround) holdin
 ## 4. FLUX 3.1 Video 4K Product Commercial Prompt Builder
 
 - **Category**: E-Commerce & Ads · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `16:9`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/flux-3-1-4k-product-commercial](https://prompts.aigcultra.com/templates/flux-3-1-4k-product-commercial)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/flux-3-1-4k-product-commercial](https://prompt.aigcultra.com/templates/flux-3-1-4k-product-commercial)
 
 Leverage FLUX 3.1 Video's 4K fidelity and tight 1–8 reference lock to turn a single studio product photo into a broadcast-grade commercial shot.
 
@@ -150,7 +150,7 @@ A matte white and neon-lime running shoe (@image1) drops from above onto texture
 ## 5. FLUX 3.1 Video Virtual Try-On & Fashion Lookbook Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `9:16`, `3 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion](https://prompts.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion](https://prompt.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion)
 
 Describe fabric weight, seam tension, and natural runway turns so your e-commerce apparel stays faithful to the flat-lay garment reference.
 
@@ -176,7 +176,7 @@ Model (@image1) wearing chunky oatmeal cable-knit sweater (@image2) in a bright 
 ## 6. New Year 2027 Viral AI Video Prompts (Burn 2026 / 2027 Handshake)
 
 - **Category**: Seasonal Trend · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/new-year-2027-ai-video-prompts](https://prompts.aigcultra.com/templates/new-year-2027-ai-video-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/new-year-2027-ai-video-prompts](https://prompt.aigcultra.com/templates/new-year-2027-ai-video-prompts)
 
 Ride the December 2026 – January 2027 TikTok & Reels surge with single-photo cinematic countdown templates locked to your reference portrait.
 
@@ -202,7 +202,7 @@ Subject: Two versions of the person from @image1—the 2026 self in a casual hoo
 ## 7. TikTok Pet Dance & Comedy Meme Video Prompts
 
 - **Category**: Viral Social Memes · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `10s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/tiktok-pet-dance-meme-prompts](https://prompts.aigcultra.com/templates/tiktok-pet-dance-meme-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/tiktok-pet-dance-meme-prompts](https://prompt.aigcultra.com/templates/tiktok-pet-dance-meme-prompts)
 
 Lock pet fur markings and facial proportions while giving clear comedic choreography and clean beat-synced audio cues.
 
@@ -228,7 +228,7 @@ The dog from @image1 wearing tiny dark sunglasses stands upright inside a brushe
 ## 8. High-Converting UGC Ad & Talking Creator Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `18s`, `9:16`, `2 img / 0 vid / 1 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/ugc-ad-talking-creator-prompts](https://prompts.aigcultra.com/templates/ugc-ad-talking-creator-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/ugc-ad-talking-creator-prompts](https://prompt.aigcultra.com/templates/ugc-ad-talking-creator-prompts)
 
 Create believable 15–30 second handheld TikTok Shop and Meta Reels UGC hooks with natural pauses, product handling, and clean native voice.
 
@@ -254,7 +254,7 @@ Close-up overhead 9:16 demo on a wooden desk: tangled charging cables are swiftl
 ## 9. AI Music Video Prompts (Synced with Google Lyria 4 Tracks)
 
 - **Category**: Music & Audio Sync · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `30s`, `16:9`, `2 img / 0 vid / 1 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/lyria-4-music-video-sync-prompts](https://prompts.aigcultra.com/templates/lyria-4-music-video-sync-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/lyria-4-music-video-sync-prompts](https://prompt.aigcultra.com/templates/lyria-4-music-video-sync-prompts)
 
 Feed your Lyria 4 generated song as @audio1 and map visual energy curves—verse calm, pre-chorus build, chorus kinetic burst—directly into your video prompt.
 
@@ -280,7 +280,7 @@ Cozy late-night Tokyo apartment window overlooking glowing rain-streaked train t
 ## 10. Kling AI Cinematic Action, Fluid & Smoke Physics Prompts
 
 - **Category**: Cinema & VFX · **Primary Model**: Kling AI (2.6 / 3.0) · **Default**: `5s`, `16:9`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/kling-cinematic-action-physics](https://prompts.aigcultra.com/templates/kling-cinematic-action-physics)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/kling-cinematic-action-physics](https://prompt.aigcultra.com/templates/kling-cinematic-action-physics)
 
 Harness Kling AI's superior weight, gravity, and fluid physics by isolating one concrete physical cause-and-effect arc per 5–10s shot.
 
@@ -306,7 +306,7 @@ Close-up 100mm macro shot of a bottomless stainless steel espresso portafilter (
 ## 11. Google Veo 3.1 Cinema Dialogue & Street Documentary Prompts
 
 - **Category**: Cinema & Dialogue · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/veo-3-1-documentary-dialogue](https://prompts.aigcultra.com/templates/veo-3-1-documentary-dialogue)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/veo-3-1-documentary-dialogue](https://prompt.aigcultra.com/templates/veo-3-1-documentary-dialogue)
 
 Structure 8-second Veo 3.1 scenes with concise 12–18 word spoken lines, layered ambient soundscapes, and explicit subtitle suppression.
 
@@ -332,7 +332,7 @@ Structure 8-second Veo 3.1 scenes with concise 12–18 word spoken lines, layere
 ## 12. Seedance 2.0 Viral 9:16 TikTok Transition & Hook Prompts
 
 - **Category**: Viral Social Memes · **Primary Model**: Seedance 2.0 · **Default**: `10s`, `9:16`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/seedance-tiktok-transition-hook](https://prompts.aigcultra.com/templates/seedance-tiktok-transition-hook)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/seedance-tiktok-transition-hook](https://prompt.aigcultra.com/templates/seedance-tiktok-transition-hook)
 
 Use explicit camera transition verbs (whip-pan, snap-zoom, match-cut) and center-safe 9:16 composition to maximize first-3-second retention.
 
@@ -358,7 +358,7 @@ Use explicit camera transition verbs (whip-pan, snap-zoom, match-cut) and center
 ## 13. Hailuo AI (MiniMax / H3) 2D Anime & Family Story Prompts
 
 - **Category**: Animation & Short Drama · **Primary Model**: Hailuo AI (MiniMax 2.3 / H3) · **Default**: `6s`, `9:16`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/hailuo-anime-character-drama](https://prompts.aigcultra.com/templates/hailuo-anime-character-drama)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/hailuo-anime-character-drama](https://prompt.aigcultra.com/templates/hailuo-anime-character-drama)
 
 Lock 2D illustration line weight, character outfits, and vivid 3-beat facial acting so MiniMax Hailuo delivers lively animated short-drama shots.
 
@@ -384,7 +384,7 @@ Lock 2D illustration line weight, character outfits, and vivid 3-beat facial act
 ## 14. AI Miniature Tilt-Shift Diorama & Living Toy World Prompts
 
 - **Category**: Viral Visual Effects · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/miniature-tilt-shift-diorama](https://prompts.aigcultra.com/templates/miniature-tilt-shift-diorama)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/miniature-tilt-shift-diorama](https://prompt.aigcultra.com/templates/miniature-tilt-shift-diorama)
 
 Combine elevated 45-degree macro perspective, shallow tilt-shift blur bands, and charming tiny stop-motion movement for ultra-shareable reels.
 
@@ -410,7 +410,7 @@ Subject: A ceramic morning coffee mug (@image1) on a wooden desk whose dark espr
 ## 15. SaaS & App Launch 3D Motion Promo Video Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/saas-app-promo-motion-video](https://prompts.aigcultra.com/templates/saas-app-promo-motion-video)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/saas-app-promo-motion-video](https://prompt.aigcultra.com/templates/saas-app-promo-motion-video)
 
 Create studio-grade 4K hardware B-roll and tactile floating device reveals for SaaS landing pages, X launch posts, and Product Hunt demos.
 
@@ -436,7 +436,7 @@ A frameless titanium smartphone showing the mobile app screen (@image1) levitate
 ## 16. ASMR Glass Fruit Slicing & Crisp Foley Video Prompts
 
 - **Category**: Viral Visual Effects · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts](https://prompts.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts](https://prompt.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts)
 
 Combine translucent glass-fruit material optics with close-mic crystalline crunch foley and zero background music for viral ASMR Shorts and Reels.
 
@@ -462,7 +462,7 @@ A glowing amber translucent glass mango resting on dark honed slate. A heavy Dam
 ## 17. Real Estate Luxury Interior Walkthrough & Twilight Prompts
 
 - **Category**: Architecture & Real Estate · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/real-estate-luxury-walkthrough](https://prompts.aigcultra.com/templates/real-estate-luxury-walkthrough)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/real-estate-luxury-walkthrough](https://prompt.aigcultra.com/templates/real-estate-luxury-walkthrough)
 
 Animate static architectural listing photos into stabilized luxury property tours while keeping straight wall verticals and authentic room layouts intact.
 
@@ -488,7 +488,7 @@ Modern glass hillside residence (@image1) transitioning smoothly from warm sunse
 ## 18. Gourmet Food & Melting Cheese Slow-Motion Commercial Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: Kling AI (2.6 / 3.0) · **Default**: `5s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/gourmet-food-commercial-slow-motion](https://prompts.aigcultra.com/templates/gourmet-food-commercial-slow-motion)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/gourmet-food-commercial-slow-motion](https://prompt.aigcultra.com/templates/gourmet-food-commercial-slow-motion)
 
 Showcase thick sauce viscosity, rising steam wisps, and crispy high-speed texture drops that convert viewers for restaurant and beverage ads.
 
@@ -514,7 +514,7 @@ A crystal-clear ribbed glass filled with gleaming ice cubes and chilled oat milk
 ## 19. Kling AI Start-to-End Frame Morph & Transformation Prompts
 
 - **Category**: Cinema & VFX · **Primary Model**: Kling AI (2.6 / 3.0) · **Default**: `5s`, `16:9`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/kling-start-end-frame-morph](https://prompts.aigcultra.com/templates/kling-start-end-frame-morph)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/kling-start-end-frame-morph](https://prompt.aigcultra.com/templates/kling-start-end-frame-morph)
 
 Bridge two completely different reference frames cleanly by choreographing a physical wave, light sweep, or swirling particle seam between Frame A and Frame B.
 
@@ -540,7 +540,7 @@ An overhead architectural ink-and-pencil blueprint (@image1) morphs smoothly upw
 ## 20. Luxury Automotive Night Tracking & Wet Asphalt Prompts
 
 - **Category**: Cinema & VFX · **Primary Model**: Kling AI (2.6 / 3.0) · **Default**: `5s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/luxury-car-night-commercial](https://prompts.aigcultra.com/templates/luxury-car-night-commercial)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/luxury-car-night-commercial](https://prompt.aigcultra.com/templates/luxury-car-night-commercial)
 
 Capture convincing tire rotation, rain-slicked reflections, and Russian-arm chase energy without warped wheel spokes or melting bodywork.
 
@@ -566,7 +566,7 @@ A deep obsidian grand tourer (@image1) cruising smoothly around a sweeping coast
 ## 21. Luminous Anime & Cyberpunk Cityscape Story Prompts
 
 - **Category**: Animation & Short Drama · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `20s`, `16:9`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts](https://prompts.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts](https://prompt.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts)
 
 Blend painterly twilight cloud lighting, glowing viaduct trains, and wind-blown hair physics into lush 15–25s anime openings and lo-fi visuals.
 
@@ -592,7 +592,7 @@ Subject: A young anime traveler (@image1) with wind-blown dark navy hair standin
 ## 22. Two-Host AI Podcast Clip & Studio Dialogue Prompts
 
 - **Category**: Audio-Visual Sync · **Primary Model**: HappyWan (Wan 4.0) · **Default**: `25s`, `9:16`, `2 img / 0 vid / 2 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/ai-podcast-clip-avatar-prompts](https://prompts.aigcultra.com/templates/ai-podcast-clip-avatar-prompts)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/ai-podcast-clip-avatar-prompts](https://prompt.aigcultra.com/templates/ai-podcast-clip-avatar-prompts)
 
 Produce natural back-and-forth studio podcast clips with clear speaker turns, authentic nodding reactions, and clean close-mic audio ready for Shorts.
 
@@ -618,7 +618,7 @@ Subject: Sharp startup operator (@image1) wearing headphones beside a studio bro
 ## 23. 4K First-Person E-Commerce Unboxing POV Video Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `9:16`, `2 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/ecommerce-unboxing-hands-pov](https://prompts.aigcultra.com/templates/ecommerce-unboxing-hands-pov)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/ecommerce-unboxing-hands-pov](https://prompt.aigcultra.com/templates/ecommerce-unboxing-hands-pov)
 
 Deliver tactile first-person unboxing proof with clean natural hand anatomy, smooth rigid-box friction, and crisp 4K product packaging lock.
 
@@ -644,7 +644,7 @@ Overhead tabletop POV on warm travertine stone: manicured hands untie a satin cr
 ## 24. 4K Jewelry & Luxury Watch Macro Refraction Video Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: FLUX 3.1 Video · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/jewelry-macro-sparkle-commercial](https://prompts.aigcultra.com/templates/jewelry-macro-sparkle-commercial)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/jewelry-macro-sparkle-commercial](https://prompt.aigcultra.com/templates/jewelry-macro-sparkle-commercial)
 
 Capture razor-sharp gemstone facets, sweeping watch-hand motion, and authentic prismatic light dispersion for high-margin luxury jewelry ads.
 
@@ -670,7 +670,7 @@ Extreme 100mm macro shot of a brushed steel mechanical wristwatch (@image1) rest
 ## 25. Seedance 2.0 9:16 Fitness & Sport Energy Reel Prompts
 
 - **Category**: Viral Social Memes · **Primary Model**: Seedance 2.0 · **Default**: `8s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/seedance-fitness-energy-reel](https://prompts.aigcultra.com/templates/seedance-fitness-energy-reel)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/seedance-fitness-energy-reel](https://prompt.aigcultra.com/templates/seedance-fitness-energy-reel)
 
 Pair explosive chalk bursts, athletic speed ramps, and beat-synced camera whip-pushes to create high-energy 9:16 gym and sportswear Reels.
 
@@ -696,7 +696,7 @@ Pair explosive chalk bursts, athletic speed ramps, and beat-synced camera whip-p
 ## 26. Seedance 2.0 9:16 Multi-Outfit Fashion Swap Prompts
 
 - **Category**: E-Commerce & Ads · **Primary Model**: Seedance 2.0 · **Default**: `10s`, `9:16`, `3 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/seedance-fashion-outfit-swap](https://prompts.aigcultra.com/templates/seedance-fashion-outfit-swap)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/seedance-fashion-outfit-swap](https://prompt.aigcultra.com/templates/seedance-fashion-outfit-swap)
 
 Showcase 2–3 apparel SKUs in a single 10-second vertical Reel by triggering crisp wardrobe swaps on natural spins, finger snaps, or coat sweeps.
 
@@ -722,7 +722,7 @@ Showcase 2–3 apparel SKUs in a single 10-second vertical Reel by triggering cr
 ## 27. Cinematic FPV Drone One-Take Flythrough Video Prompts
 
 - **Category**: Viral Visual Effects · **Primary Model**: Seedance 2.0 · **Default**: `10s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough](https://prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough](https://prompt.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough)
 
 Trigger adrenaline-pumping aerial FPV immersion with explicit banking angles, horizon tilt cues, and speed-ramped landmark reveals.
 
@@ -748,7 +748,7 @@ Unbroken continuous FPV cinema drone gliding smoothly at night down a glowing ra
 ## 28. Hailuo AI 3D Vinyl Blind-Box Toy & Desk Skit Prompts
 
 - **Category**: Animation & Short Drama · **Primary Model**: Hailuo AI (MiniMax 2.3 / H3) · **Default**: `6s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation](https://prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation](https://prompt.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation)
 
 Turn adorable designer vinyl toys into charming 6–8 second desk animations with tactile matte shaders, wobbly hops, and irresistible micro-reactions.
 
@@ -774,7 +774,7 @@ A tiny handcrafted matte-clay kitten figurine (@image1) wearing a knitted ochre 
 ## 29. Hailuo AI Expressive Comedy & Talking Pet Reaction Prompts
 
 - **Category**: Viral Social Memes · **Primary Model**: Hailuo AI (MiniMax 2.3 / H3) · **Default**: `6s`, `9:16`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit](https://prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit](https://prompt.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit)
 
 Sequence crisp comedic timing — calm stare, wide-eyed shock, slow deadpan look straight at the camera — for ultra-shareable pet meme reels.
 
@@ -800,7 +800,7 @@ Sequence crisp comedic timing — calm stare, wide-eyed shock, slow deadpan look
 ## 30. Google Veo 3.1 Sci-Fi Movie Trailer & Voiceover Prompts
 
 - **Category**: Cinema & Dialogue · **Primary Model**: Google Veo 3.1 · **Default**: `8s`, `16:9`, `1 img / 0 vid / 0 aud`
-- **Interactive Builder**: [prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer](https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer)
+- **Interactive Builder**: [prompt.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer](https://prompt.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer)
 
 Combine monumental planetary architecture, dramatic anamorphic lighting, and crisp under-15-word trailer narration to build Hollywood-grade concept teasers.
 
