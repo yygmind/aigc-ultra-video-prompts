@@ -1,5 +1,15 @@
 # AIGC Ultra Prompt — Multi-Model AI Video Prompt Cheat Sheet & Validator
 
+### [宋式美学 · Song Dynasty Aesthetics](https://prompts.aigcultra.com/videos/song)
+
+[Eight film studies](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/song/train) · [CSV](song.csv) · [JSONL](song.jsonl)
+
+Watch [a boat cross a snowy river](https://prompts.aigcultra.com/videos/song#winter-crossing), [a dragonfly hover over a lotus](https://prompts.aigcultra.com/videos/song#lotus-wing) or [a guqin player in window light](https://prompts.aigcultra.com/videos/song#qin-and-celadon). The collection pairs one timestamp from each December 2026 film with Chinese and English prompts for a still image and motion.
+
+The films are by [@fadeaway2024](https://x.com/fadeaway2024/status/2134981804453245141) and [@PixelAigc](https://x.com/PixelAigc/status/2135152082298585210). The creators describe using Seedance 2.6 and MiniMax H3 with pi-H3 1.5 respectively. Each row identifies the creator, original post, shot time in seconds and available production notes. We wrote the prompts from the footage. They describe one shot and may give different results. Use an image you have permission to animate. The files contain links and text only. The authors retain their media rights.
+
+### Original-prompt gallery
+
 [Watch 84 image-to-video examples](https://prompts.aigcultra.com/videos) · [CSV](gallery.csv) · [JSONL](gallery.jsonl) · [Dataset viewer](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/gallery)
 
 **47 original prompts, 6 models, 28 comparisons.** Pick a scene and select **Compare all**. The clips share a starting image and a prompt. Settings and seeds can differ. A single run cannot establish a model ranking.
