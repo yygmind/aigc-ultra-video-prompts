@@ -43,11 +43,11 @@ For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Models Covered](https://img.shields.io/badge/Models-8%20Frontier%20Generators-emerald)](https://prompt.aigcultra.com/compare)
 [![Templates](https://img.shields.io/badge/Blueprints-34%20Templates%20%2F%2068%20Prompts-violet)](https://prompt.aigcultra.com/#gallery)
-[![Interactive Studio](https://img.shields.io/badge/Interactive%20Converter-prompts.aigcultra.com-orange)](https://prompt.aigcultra.com/converter)
+[![Interactive Studio](https://img.shields.io/badge/Interactive%20Converter-prompt.aigcultra.com-orange)](https://prompt.aigcultra.com/converter)
 
 A curated, machine-readable prompt engineering cheat sheet, syntax comparison guide, and pre-flight cost validator covering **8 December 2026 frontier AI video generators**: **Meta Muse Video 2**, **Kling AI (4.5 / 4.0)**, **Seedance (2.6 / 2.5)**, **MiniMax H3 (Hailuo 3.0)**, **Google Gemini Omni**, **Google Veo 3.1**, **HappyWan (Wan 4.0)**, and **FLUX 3.1 Video**.
 
-> **Interactive Browser Version (Free, No Login):** Visual 16:9 storyboard previews, live 8-model syntax converter, and take-cost estimator live at **[prompts.aigcultra.com](https://prompt.aigcultra.com)** (Converter: [prompts.aigcultra.com/converter](https://prompt.aigcultra.com/converter)).
+> **Interactive Browser Version (Free, No Login):** Visual 16:9 storyboard previews, live 8-model syntax converter, and take-cost estimator live at **[prompt.aigcultra.com](https://prompt.aigcultra.com)** (Converter: [prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter)).
 
 ---
 
