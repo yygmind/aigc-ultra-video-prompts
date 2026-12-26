@@ -1,15 +1,17 @@
 # AIGC Ultra Prompt — Multi-Model AI Video Prompt Cheat Sheet & Validator
 
-[Explore 100 videos from 8 model versions](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2) · [Browse the clip index](gallery.csv)
+[Watch 58 image-to-video examples](https://prompts.aigcultra.com/videos) · [CSV](gallery.csv) · [JSONL](gallery.jsonl) · [Dataset viewer](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/gallery)
 
-The gallery pairs 56 original prompts with real outputs. For 29 prompts, choose **Compare all** to see how different models handled the same words.
+**33 original prompts, 6 models, 19 comparisons.** Pick a scene and select **Compare all**. The clips share a starting image and a prompt. Settings and seeds can differ. A single run cannot establish a model ranking.
 
-| Open a comparison | Models | What to watch |
+| Scene | Models | What to watch |
 | --- | --- | --- |
-| [Latte art](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2#latte) | Veo 3.1, Seedance 1 Pro, Wan 2.1 | Does the milk stream stay connected to the pattern as the camera moves? |
-| [Red silk at dawn](https://prompts.aigcultra.com/videos?utm_source=repository&utm_medium=referral&utm_campaign=gallery_v2#silk-veo3) | Veo 3, HunyuanVideo, Luma Ray 2 | Follow the hem of the dress through the turn and check its reflection. |
+| [A catch in the snow](https://prompts.aigcultra.com/videos#snow-catch) | Kling 4.0, MiniMax H3 Max, Gemini Omni 1.2 Flash | Follow the frisbee as it reaches the dog's mouth. Does its shape survive contact? |
+| [Coffee pour](https://prompts.aigcultra.com/videos#coffee) | Kling 4.0, MiniMax H3 Max | Trace the stream to the rim of the cup. Does it stay connected? |
 
-Group rows by `scene_id` to compare clips. Each `view_prompt` link opens the matching video and its copyable prompt. The index preserves Rapidata’s prompt text and adds scene labels, viewing links and original file checksums. Each row links to its pinned source. [Apache 2.0](Apache-2.0.txt) applies to the Rapidata material. [Load the gallery as a dataset](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts). The 60 editable templates below are a separate collection.
+Group rows by `scene_id`. Use `view_prompt` to open the exact clip, `start_image` and `prompt` to reproduce the input, and `generate_url` to visit the matching provider. External generation may cost money. Each `video_url` links to a resized, silent MP4, and `poster_url` links to an extracted frame. The index links to the original videos and records their dimensions, durations, source rows, dataset revisions, pair sides and SHA-256 checksums. The media stay on their hosts.
+
+**Attribution.** Rapidata (Giger et al., 2026) · [Realism](https://huggingface.co/datasets/Rapidata/image-to-video-realism-human-feedback-benchmark/tree/74606a530cb46cea485c0ba5e9f91b482392787c) · [Camera movement](https://huggingface.co/datasets/Rapidata/image-to-video-camera-movement-human-feedback-benchmark/tree/0d80d310babd6b3ab59b2e98076f42d72f9dfcbd) · [Robot manipulation](https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark/tree/5320c25548ae6bc560a9e50b7c3e08157c2dd5e3). The benchmark data and annotations are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected examples, added titles and categories, and preserved the original prompts. Model outputs remain subject to provider terms. Camera study inputs retain [Pexels](https://www.pexels.com/license/) and [Pixabay](https://pixabay.com/service/license-summary/) terms. Robotics inputs come from [NVIDIA DreamGen Bench](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Eval) (Jang et al., 2025). The 60 editable templates below are separate.
 
 For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate), use 16:9 or 9:16 and 4, 6 or 8 seconds. Asset reference images require 8 seconds. The HappyWan estimate uses [Alibaba Cloud International 1080p](https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885) at $0.20 per output second, excluding video inputs. Other prices are planning examples.
 
