@@ -1,6 +1,6 @@
 # 6-Model Prompt Syntax Cheat Sheet (Same Scene, 6 Dialects)
 
-> Want to convert your own rough scene idea into all 6 dialects automatically? Use the free browser converter at **[prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter)**.
+> Want to convert your own rough scene idea into all 6 dialects automatically? Use the free browser converter at **[prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter)**.
 
 ---
 
@@ -65,4 +65,4 @@ A frosted amber glass serum bottle (@image1), hit from behind by a single sweepi
 2. **Never Leave Audio Blank on Default-Audio Models**: On HappyWan, FLUX 3.1, Veo 3.1, and Seedance 2.0, explicitly write `"no background music, subtle room tone only"` if you plan to add your own soundtrack in post.
 3. **Use Hybrid Multi-Model Timelines**: Shoot a crisp 5–8s **FLUX 3.1 4K** hook, cut to a 20–30s **HappyWan (Wan 4.0)** talking presenter, and splice in 5s **Kling** action B-roll or **Hailuo** comedic character reactions.
 4. **Cap Spoken Dialogue Strictly by Clip Length**: Budget roughly `2–2.5 words/sec` — for an 8-second Veo 3.1 clip, stay strictly under `16–18 words` so speech never cuts off mid-syllable.
-5. **Pre-Flight Check Before Calling APIs**: Run `node scripts/validate-prompt.mjs --compare --duration 10 --images 3` or paste into [prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter) to spot duration and reference overflows before spending GPU credits.
+5. **Pre-Flight Check Before Calling APIs**: Run `node scripts/validate-prompt.mjs --compare --duration 10 --images 3` or paste into [prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter) to spot duration and reference overflows before spending GPU credits.
