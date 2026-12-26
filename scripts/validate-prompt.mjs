@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Zero-dependency pre-flight validator & cost estimator for 6 AI video models.
- * Data synced with https://prompts.aigcultra.com
+ * Data synced with https://prompt.aigcultra.com
  *
  * Usage:
  *   node scripts/validate-prompt.mjs --model happywan --duration 35 --images 4 --videos 1 --audio-refs 1 --audio
@@ -116,7 +116,7 @@ if (![args.duration, args.images, args.videos, args.audioRefs].every(n => Number
 if (args.help) {
   console.log(`
 AIGC Ultra Prompt — Pre-Flight Validator
-Interactive studio: https://prompts.aigcultra.com/converter
+Interactive studio: https://prompt.aigcultra.com/converter
 
 Usage:
   node scripts/validate-prompt.mjs --model <id> --duration <sec> [--aspect 16:9] [--images N] [--videos N] [--audio-refs N] [--audio]
@@ -150,7 +150,7 @@ if (args.compare) {
         r.retry3x + (r.issues.some(i => i.startsWith("[ERROR]")) ? "  CHECK SETTINGS" : "")
     );
   }
-  console.log("\nInteractive 6-model converter: https://prompts.aigcultra.com/converter\n");
+  console.log("\nInteractive 6-model converter: https://prompt.aigcultra.com/converter\n");
   process.exit(0);
 }
 
@@ -168,7 +168,7 @@ console.log(`Duration:    ${args.duration}s (allowed: ${spec.id === "veo-3-1" ? 
 console.log(`References:  ${res.totalRefs}/${spec.maxReferences} (${args.images} img, ${args.videos} vid, ${args.audioRefs} aud)`);
 console.log(`Resolution:  ${spec.maxResolution}`);
 console.log(`1x Take Est: ${res.singleTake}  |  3 Takes Est: ${res.retry3x}`);
-console.log(`Builder URL: https://prompts.aigcultra.com/models/${spec.slug}`);
+console.log(`Builder URL: https://prompt.aigcultra.com/models/${spec.slug}`);
 console.log("");
 if (res.issues.length === 0) {
   console.log("[PASS] All hard constraints look good.");
