@@ -6,7 +6,7 @@
     "category": "Long-Form Narrative",
     "badge": "Wan 4.0 Exclusive",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/happywan-45s-multi-shot-story",
+    "url": "https://prompt.aigcultra.com/templates/happywan-45s-multi-shot-story",
     "summary": "Structure 3-act micro-films (0–15s, 15–30s, 30–45s) so HappyWan holds character identity, props, and lighting across a full 45-second single pass.",
     "preset": {
       "model": "happywan",
@@ -64,7 +64,7 @@
     "category": "Audio-Visual Sync",
     "badge": "30+ Languages",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/happywan-native-audio-dialogue",
+    "url": "https://prompt.aigcultra.com/templates/happywan-native-audio-dialogue",
     "summary": "Separate spoken dialogue, vocal emotion, and background room tone so your HappyWan characters speak cleanly without music drowning out the voice.",
     "preset": {
       "model": "happywan",
@@ -109,7 +109,7 @@
     "category": "Character & World Lock",
     "badge": "Pro Workflow",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/wan-4-70-reference-character-consistency",
+    "url": "https://prompt.aigcultra.com/templates/wan-4-70-reference-character-consistency",
     "summary": "Avoid reference soup when attaching multiple cast portraits, wardrobe angles, scene plates, and voice clips in HappyWan (Wan 4.0).",
     "preset": {
       "model": "happywan",
@@ -162,7 +162,7 @@
     "category": "E-Commerce & Ads",
     "badge": "4K Crisp",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/flux-3-1-4k-product-commercial",
+    "url": "https://prompt.aigcultra.com/templates/flux-3-1-4k-product-commercial",
     "summary": "Leverage FLUX 3.1 Video's 4K fidelity and tight 1–8 reference lock to turn a single studio product photo into a broadcast-grade commercial shot.",
     "preset": {
       "model": "flux-3-1",
@@ -206,7 +206,7 @@
     "category": "E-Commerce & Ads",
     "badge": "High ROI",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion",
+    "url": "https://prompt.aigcultra.com/templates/flux-3-1-virtual-try-on-fashion",
     "summary": "Describe fabric weight, seam tension, and natural runway turns so your e-commerce apparel stays faithful to the flat-lay garment reference.",
     "preset": {
       "model": "flux-3-1",
@@ -250,7 +250,7 @@
     "category": "Seasonal Trend",
     "badge": "Trending Dec 2026",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/new-year-2027-ai-video-prompts",
+    "url": "https://prompt.aigcultra.com/templates/new-year-2027-ai-video-prompts",
     "summary": "Ride the December 2026 – January 2027 TikTok & Reels surge with single-photo cinematic countdown templates locked to your reference portrait.",
     "preset": {
       "model": "flux-3-1",
@@ -294,7 +294,7 @@
     "category": "Viral Social Memes",
     "badge": "High Shareability",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/tiktok-pet-dance-meme-prompts",
+    "url": "https://prompt.aigcultra.com/templates/tiktok-pet-dance-meme-prompts",
     "summary": "Lock pet fur markings and facial proportions while giving clear comedic choreography and clean beat-synced audio cues.",
     "preset": {
       "model": "happywan",
@@ -338,7 +338,7 @@
     "category": "E-Commerce & Ads",
     "badge": "Performance Marketing",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/ugc-ad-talking-creator-prompts",
+    "url": "https://prompt.aigcultra.com/templates/ugc-ad-talking-creator-prompts",
     "summary": "Create believable 15–30 second handheld TikTok Shop and Meta Reels UGC hooks with natural pauses, product handling, and clean native voice.",
     "preset": {
       "model": "happywan",
@@ -382,7 +382,7 @@
     "category": "Music & Audio Sync",
     "badge": "Audio-Driven",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/lyria-4-music-video-sync-prompts",
+    "url": "https://prompt.aigcultra.com/templates/lyria-4-music-video-sync-prompts",
     "summary": "Feed your Lyria 4 generated song as @audio1 and map visual energy curves—verse calm, pre-chorus build, chorus kinetic burst—directly into your video prompt.",
     "preset": {
       "model": "happywan",
@@ -435,7 +435,7 @@
     "category": "Cinema & VFX",
     "badge": "Kling Specialty",
     "recommendedModel": "kling",
-    "url": "https://prompts.aigcultra.com/templates/kling-cinematic-action-physics",
+    "url": "https://prompt.aigcultra.com/templates/kling-cinematic-action-physics",
     "summary": "Harness Kling AI's superior weight, gravity, and fluid physics by isolating one concrete physical cause-and-effect arc per 5–10s shot.",
     "preset": {
       "model": "kling",
@@ -479,7 +479,7 @@
     "category": "Cinema & Dialogue",
     "badge": "Veo 3.1 Flagship",
     "recommendedModel": "veo-3-1",
-    "url": "https://prompts.aigcultra.com/templates/veo-3-1-documentary-dialogue",
+    "url": "https://prompt.aigcultra.com/templates/veo-3-1-documentary-dialogue",
     "summary": "Structure 8-second Veo 3.1 scenes with concise 12–18 word spoken lines, layered ambient soundscapes, and explicit subtitle suppression.",
     "preset": {
       "model": "veo-3-1",
@@ -523,7 +523,7 @@
     "category": "Viral Social Memes",
     "badge": "Seedance 2.0",
     "recommendedModel": "seedance-2",
-    "url": "https://prompts.aigcultra.com/templates/seedance-tiktok-transition-hook",
+    "url": "https://prompt.aigcultra.com/templates/seedance-tiktok-transition-hook",
     "summary": "Use explicit camera transition verbs (whip-pan, snap-zoom, match-cut) and center-safe 9:16 composition to maximize first-3-second retention.",
     "preset": {
       "model": "seedance-2",
@@ -576,7 +576,7 @@
     "category": "Animation & Short Drama",
     "badge": "Hailuo / H3",
     "recommendedModel": "hailuo",
-    "url": "https://prompts.aigcultra.com/templates/hailuo-anime-character-drama",
+    "url": "https://prompt.aigcultra.com/templates/hailuo-anime-character-drama",
     "summary": "Lock 2D illustration line weight, character outfits, and vivid 3-beat facial acting so MiniMax Hailuo delivers lively animated short-drama shots.",
     "preset": {
       "model": "hailuo",
@@ -620,7 +620,7 @@
     "category": "Viral Visual Effects",
     "badge": "Cross-Model Favorite",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/miniature-tilt-shift-diorama",
+    "url": "https://prompt.aigcultra.com/templates/miniature-tilt-shift-diorama",
     "summary": "Combine elevated 45-degree macro perspective, shallow tilt-shift blur bands, and charming tiny stop-motion movement for ultra-shareable reels.",
     "preset": {
       "model": "flux-3-1",
@@ -664,7 +664,7 @@
     "category": "E-Commerce & Ads",
     "badge": "Product Hunt Launch",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/saas-app-promo-motion-video",
+    "url": "https://prompt.aigcultra.com/templates/saas-app-promo-motion-video",
     "summary": "Create studio-grade 4K hardware B-roll and tactile floating device reveals for SaaS landing pages, X launch posts, and Product Hunt demos.",
     "preset": {
       "model": "flux-3-1",
@@ -708,7 +708,7 @@
     "category": "Viral Visual Effects",
     "badge": "Viral ASMR",
     "recommendedModel": "veo-3-1",
-    "url": "https://prompts.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts",
+    "url": "https://prompt.aigcultra.com/templates/asmr-glass-fruit-slicing-prompts",
     "summary": "Combine translucent glass-fruit material optics with close-mic crystalline crunch foley and zero background music for viral ASMR Shorts and Reels.",
     "preset": {
       "model": "veo-3-1",
@@ -752,7 +752,7 @@
     "category": "Architecture & Real Estate",
     "badge": "Agency Favorite",
     "recommendedModel": "veo-3-1",
-    "url": "https://prompts.aigcultra.com/templates/real-estate-luxury-walkthrough",
+    "url": "https://prompt.aigcultra.com/templates/real-estate-luxury-walkthrough",
     "summary": "Animate static architectural listing photos into stabilized luxury property tours while keeping straight wall verticals and authentic room layouts intact.",
     "preset": {
       "model": "veo-3-1",
@@ -796,7 +796,7 @@
     "category": "E-Commerce & Ads",
     "badge": "Commercial VFX",
     "recommendedModel": "kling",
-    "url": "https://prompts.aigcultra.com/templates/gourmet-food-commercial-slow-motion",
+    "url": "https://prompt.aigcultra.com/templates/gourmet-food-commercial-slow-motion",
     "summary": "Showcase thick sauce viscosity, rising steam wisps, and crispy high-speed texture drops that convert viewers for restaurant and beverage ads.",
     "preset": {
       "model": "kling",
@@ -840,7 +840,7 @@
     "category": "Cinema & VFX",
     "badge": "Keyframe Lock",
     "recommendedModel": "kling",
-    "url": "https://prompts.aigcultra.com/templates/kling-start-end-frame-morph",
+    "url": "https://prompt.aigcultra.com/templates/kling-start-end-frame-morph",
     "summary": "Bridge two completely different reference frames cleanly by choreographing a physical wave, light sweep, or swirling particle seam between Frame A and Frame B.",
     "preset": {
       "model": "kling",
@@ -884,7 +884,7 @@
     "category": "Cinema & VFX",
     "badge": "High-CPM Niche",
     "recommendedModel": "kling",
-    "url": "https://prompts.aigcultra.com/templates/luxury-car-night-commercial",
+    "url": "https://prompt.aigcultra.com/templates/luxury-car-night-commercial",
     "summary": "Capture convincing tire rotation, rain-slicked reflections, and Russian-arm chase energy without warped wheel spokes or melting bodywork.",
     "preset": {
       "model": "kling",
@@ -928,7 +928,7 @@
     "category": "Animation & Short Drama",
     "badge": "Anime Cinema",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts",
+    "url": "https://prompt.aigcultra.com/templates/cyberpunk-anime-cityscape-prompts",
     "summary": "Blend painterly twilight cloud lighting, glowing viaduct trains, and wind-blown hair physics into lush 15–25s anime openings and lo-fi visuals.",
     "preset": {
       "model": "happywan",
@@ -981,7 +981,7 @@
     "category": "Audio-Visual Sync",
     "badge": "Creator Growth",
     "recommendedModel": "happywan",
-    "url": "https://prompts.aigcultra.com/templates/ai-podcast-clip-avatar-prompts",
+    "url": "https://prompt.aigcultra.com/templates/ai-podcast-clip-avatar-prompts",
     "summary": "Produce natural back-and-forth studio podcast clips with clear speaker turns, authentic nodding reactions, and clean close-mic audio ready for Shorts.",
     "preset": {
       "model": "happywan",
@@ -1034,7 +1034,7 @@
     "category": "E-Commerce & Ads",
     "badge": "Shopify / Amazon",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/ecommerce-unboxing-hands-pov",
+    "url": "https://prompt.aigcultra.com/templates/ecommerce-unboxing-hands-pov",
     "summary": "Deliver tactile first-person unboxing proof with clean natural hand anatomy, smooth rigid-box friction, and crisp 4K product packaging lock.",
     "preset": {
       "model": "flux-3-1",
@@ -1078,7 +1078,7 @@
     "category": "E-Commerce & Ads",
     "badge": "4K Luxury",
     "recommendedModel": "flux-3-1",
-    "url": "https://prompts.aigcultra.com/templates/jewelry-macro-sparkle-commercial",
+    "url": "https://prompt.aigcultra.com/templates/jewelry-macro-sparkle-commercial",
     "summary": "Capture razor-sharp gemstone facets, sweeping watch-hand motion, and authentic prismatic light dispersion for high-margin luxury jewelry ads.",
     "preset": {
       "model": "flux-3-1",
@@ -1122,7 +1122,7 @@
     "category": "Viral Social Memes",
     "badge": "9:16 Speed Ramp",
     "recommendedModel": "seedance-2",
-    "url": "https://prompts.aigcultra.com/templates/seedance-fitness-energy-reel",
+    "url": "https://prompt.aigcultra.com/templates/seedance-fitness-energy-reel",
     "summary": "Pair explosive chalk bursts, athletic speed ramps, and beat-synced camera whip-pushes to create high-energy 9:16 gym and sportswear Reels.",
     "preset": {
       "model": "seedance-2",
@@ -1175,7 +1175,7 @@
     "category": "E-Commerce & Ads",
     "badge": "Viral Lookbook",
     "recommendedModel": "seedance-2",
-    "url": "https://prompts.aigcultra.com/templates/seedance-fashion-outfit-swap",
+    "url": "https://prompt.aigcultra.com/templates/seedance-fashion-outfit-swap",
     "summary": "Showcase 2–3 apparel SKUs in a single 10-second vertical Reel by triggering crisp wardrobe swaps on natural spins, finger snaps, or coat sweeps.",
     "preset": {
       "model": "seedance-2",
@@ -1228,7 +1228,7 @@
     "category": "Viral Visual Effects",
     "badge": "Viral POV",
     "recommendedModel": "seedance-2",
-    "url": "https://prompts.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough",
+    "url": "https://prompt.aigcultra.com/templates/seedance-travel-drone-fpv-flythrough",
     "summary": "Trigger adrenaline-pumping aerial FPV immersion with explicit banking angles, horizon tilt cues, and speed-ramped landmark reveals.",
     "preset": {
       "model": "seedance-2",
@@ -1272,7 +1272,7 @@
     "category": "Animation & Short Drama",
     "badge": "Viral 3D Cute",
     "recommendedModel": "hailuo",
-    "url": "https://prompts.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation",
+    "url": "https://prompt.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation",
     "summary": "Turn adorable designer vinyl toys into charming 6–8 second desk animations with tactile matte shaders, wobbly hops, and irresistible micro-reactions.",
     "preset": {
       "model": "hailuo",
@@ -1316,7 +1316,7 @@
     "category": "Viral Social Memes",
     "badge": "High Margin Meme",
     "recommendedModel": "hailuo",
-    "url": "https://prompts.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit",
+    "url": "https://prompt.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit",
     "summary": "Sequence crisp comedic timing — calm stare, wide-eyed shock, slow deadpan look straight at the camera — for ultra-shareable pet meme reels.",
     "preset": {
       "model": "hailuo",
@@ -1360,7 +1360,7 @@
     "category": "Cinema & Dialogue",
     "badge": "IMAX Scale",
     "recommendedModel": "veo-3-1",
-    "url": "https://prompts.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer",
+    "url": "https://prompt.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer",
     "summary": "Combine monumental planetary architecture, dramatic anamorphic lighting, and crisp under-15-word trailer narration to build Hollywood-grade concept teasers.",
     "preset": {
       "model": "veo-3-1",
