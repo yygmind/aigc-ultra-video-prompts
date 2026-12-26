@@ -21,4 +21,4 @@ Contributions of tested, production-ready AI video prompt blueprints, syntax dis
 - Kinetic 9:16 transition prompts for **Seedance 2.0**
 - Expressive 2D cel & character comedy beats for **Hailuo AI (MiniMax 2.3 / H3)**
 
-Want to test or adapt a prompt across all 6 models interactively? Try the free browser studio at [prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter).
+Want to test or adapt a prompt across all 6 models interactively? Try the free browser studio at [prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter).
