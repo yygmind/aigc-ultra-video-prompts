@@ -10,18 +10,21 @@ The films are by [@fadeaway2024](https://x.com/fadeaway2024/status/2134981804453
 
 ### Original-prompt gallery
 
-[Watch 84 image-to-video examples](https://prompts.aigcultra.com/videos) · [CSV](gallery.csv) · [JSONL](gallery.jsonl) · [Dataset viewer](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/gallery)
+[Watch 167 image-to-video examples](https://prompts.aigcultra.com/videos) · [CSV](gallery.csv) · [JSONL](gallery.jsonl) · [Dataset viewer](https://huggingface.co/datasets/aigcultra/aigc-ultra-video-prompts/viewer/gallery)
 
-**47 original prompts, 6 models, 28 comparisons.** Pick a scene and select **Compare all**. The clips share a starting image and a prompt. Settings and seeds can differ. A single run cannot establish a model ranking.
+**90 original prompts, 6 models, 56 comparisons.** Pick a scene and select **Compare all**. The clips share a starting image and a prompt. Settings and seeds can differ. A single run cannot establish a model ranking.
 
 | Scene | Models | What to watch |
 | --- | --- | --- |
+| [A scarlet lantern](https://prompts.aigcultra.com/videos#scarlet-lantern) | Gemini Omni 1.2 Flash, MiniMax H3 Max | Follow the move through the gate and compare where the lens starts to rise. |
+| [A beagle on the terrace](https://prompts.aigcultra.com/videos#beagle-view) | HappyWan, Kling 4.0, Gemini Omni 1.2 Flash | Check the view of the garden when the camera changes perspective. |
+| [Approaching the Colosseum](https://prompts.aigcultra.com/videos#rome-avenue) | Gemini Omni 1.2 Flash, Kling 4.0, MiniMax H3 Max | Compare the speed of approach and the framing of the arches. |
 | [Lighthouse dive](https://prompts.aigcultra.com/videos#surf-dive) | Kling 4.0, HappyWan, Gemini Omni 1.2 Flash | Watch how the camera clears the cliff and descends to the surf. |
 | [Doorway to the beach](https://prompts.aigcultra.com/videos#beach-door) | Gemini Omni 1.2 Flash, Kling 4.0, MiniMax H3 Max | Compare how fast the lens passes the door and settles over the sand. |
 | [A catch in the snow](https://prompts.aigcultra.com/videos#snow-catch) | Kling 4.0, MiniMax H3 Max, Gemini Omni 1.2 Flash | Follow the frisbee as it reaches the dog's mouth. Does its shape survive contact? |
 | [Coffee pour](https://prompts.aigcultra.com/videos#coffee) | Kling 4.0, MiniMax H3 Max | Trace the stream to the rim of the cup. Does it stay connected? |
 
-[Camera paths](https://prompts.aigcultra.com/videos?view=paths) collects 26 clips across 14 scenes. For these scenes, `start_image` opens the evaluation row containing `prompt_asset`. The checksum identifies the original photograph. Third-party photographs remain with their owners and are linked for evaluation only. Use a photo you have permission to use for generation.
+[Camera paths](https://prompts.aigcultra.com/videos?view=paths) collects 103 clips across 51 scenes. For these scenes, `start_image` opens the evaluation row containing `prompt_asset`. The checksum identifies the original photograph. Third-party photographs remain with their owners and are linked for evaluation only. Use a photo you have permission to use for generation.
 
 Group rows by `scene_id`. Use `view_prompt` to open the exact clip, `start_image` and `prompt` to reproduce the input, and `generate_url` to visit the matching provider. External generation may cost money. Each `video_url` links to a resized, silent MP4, and `poster_url` links to an extracted frame. The index links to the original videos and records their dimensions, durations, source rows, dataset revisions, pair sides and SHA-256 checksums. The media stay on their hosts.
 
