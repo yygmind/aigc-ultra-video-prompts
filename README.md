@@ -16,13 +16,13 @@ Group rows by `scene_id`. Use `view_prompt` to open the exact clip, `start_image
 For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate), use 16:9 or 9:16 and 4, 6 or 8 seconds. Asset reference images require 8 seconds. The HappyWan estimate uses [Alibaba Cloud International 1080p](https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885) at $0.20 per output second, excluding video inputs. Other prices are planning examples.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Models Covered](https://img.shields.io/badge/Models-6%20Flagship%20Generators-emerald)](data/models.json)
-[![Templates](https://img.shields.io/badge/Blueprints-30%20Templates%20%2F%2060%20Prompts-violet)](prompts/templates.md)
+[![Models Covered](https://img.shields.io/badge/Models-8%20Frontier%20Generators-emerald)](https://prompts.aigcultra.com/compare)
+[![Templates](https://img.shields.io/badge/Blueprints-34%20Templates%20%2F%2068%20Prompts-violet)](https://prompts.aigcultra.com/#gallery)
 [![Interactive Studio](https://img.shields.io/badge/Interactive%20Converter-prompts.aigcultra.com-orange)](https://prompts.aigcultra.com/converter)
 
-A curated, machine-readable prompt engineering cheat sheet, syntax comparison guide, and pre-flight cost validator for the 6 major AI video generators: **HappyWan (Wan 4.0)**, **FLUX 3.1 Video**, **Kling AI (2.6 / 3.0)**, **Google Veo 3.1**, **Seedance 2.0**, and **Hailuo AI (MiniMax 2.3 / H3)**.
+A curated, machine-readable prompt engineering cheat sheet, syntax comparison guide, and pre-flight cost validator covering **8 December 2026 frontier AI video generators**: **Meta Muse Video 2**, **Kling AI (4.5 / 4.0)**, **Seedance (2.6 / 2.5)**, **MiniMax H3 (Hailuo 3.0)**, **Google Gemini Omni**, **Google Veo 3.1**, **HappyWan (Wan 4.0)**, and **FLUX 3.1 Video**.
 
-> **Interactive Browser Version (Free, No Login):** Visual 16:9 storyboard previews, live 6-model syntax converter, and take-cost estimator live at **[prompts.aigcultra.com](https://prompts.aigcultra.com)** (Converter: [prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter)).
+> **Interactive Browser Version (Free, No Login):** Visual 16:9 storyboard previews, live 8-model syntax converter, and take-cost estimator live at **[prompts.aigcultra.com](https://prompts.aigcultra.com)** (Converter: [prompts.aigcultra.com/converter](https://prompts.aigcultra.com/converter)).
 
 ---
 
@@ -37,7 +37,25 @@ Most AI video rerolls happen because creators copy-paste one prompt verbatim acr
 
 ---
 
-## 6-Model Constraint & Cost Matrix
+## December 2026 Frontier Models Expansion (Meta Muse Video 2 · Kling 4.5 · Seedance 2.6 · MiniMax H3 · Gemini Omni)
+
+| Model | Single-Pass Duration | Resolution | Multimodal Reference Budget | Audio & Key Differentiator | Interactive Guide |
+|---|---|---|---|---|---|
+| **Meta Muse Video 2** | `4 – 30s` | `720p @ 24fps` (6 ratios) | Up to `30` (20 img / 5 vid / 5 aud) | Joint dialogue/SFX/music, final-frame continuation, `~$0.08/s` | [Muse Video 2 Guide →](https://prompts.aigcultra.com/models/meta-muse-video-2) |
+| **Kling AI (4.5 / 4.0)** | `3 – 45s` (4.5) / `3 – 30s` (4.0) | `480p Draft / 1080p / 4K HDR` | Up to `10` keyframes + 16k-token script | 18+ language lip-sync stereo audio, multi-shot drama | [Kling 4.5 / 4.0 Guide →](https://prompts.aigcultra.com/models/kling-ai-video) |
+| **Seedance (2.6 / 2.5)** | `4 – 30s` | `Native 4K Flagship / 1080p Flash` | Up to `50` (`@Image1`/`@Video1`/`@Audio1`) | Joint audio-video + region editing for commercial ad cuts | [Seedance 2.6 Guide →](https://prompts.aigcultra.com/models/seedance-2-0) |
+| **MiniMax H3 (Hailuo 3.0)** | `5 – 15s` | `2K (1440p @ 24fps)` | Up to `12` (9 img / 3 vid / 3 aud) | Open-weight omni-modal (ComfyUI / SGLang / vLLM) + stereo audio | [MiniMax H3 Guide →](https://prompts.aigcultra.com/models/hailuo-minimax) |
+| **Google Gemini Omni** | `3 – 15s` | `360p / 720p / 1080p / 4K` | Up to `6` images + video/audio | Native audio & conversational multi-turn edit/extension | [Gemini Omni Guide →](https://prompts.aigcultra.com/models/gemini-omni-video) |
+
+**New December 2026 Prompt Blueprints:**
+- [Meta Muse Video 2 30s Native Audio Scene](https://prompts.aigcultra.com/templates/muse-video-2-30s-native-audio-scene)
+- [Seedance 2.6 4K Multimodal `@Image1`/`@Video1` Ad Cut](https://prompts.aigcultra.com/templates/seedance-2-6-multimodal-ad-cut)
+- [Kling 4.5 45s Multi-Shot Lip-Sync Drama](https://prompts.aigcultra.com/templates/kling-4-5-45s-multi-shot-drama)
+- [MiniMax H3 2K Omni-Reference & Video Edit](https://prompts.aigcultra.com/templates/minimax-h3-2k-omni-reference-edit)
+
+---
+
+## Classic 6-Model Constraint & Cost Matrix
 
 | Metric | HappyWan (Wan 4.0) | FLUX 3.1 Video | Kling AI (2.6 / 3.0) | Google Veo 3.1 | Seedance 2.0 | Hailuo AI (MiniMax) |
 |---|---|---|---|---|---|---|
@@ -146,7 +164,14 @@ Full copy-ready prompts are available in **[prompts/templates.md](prompts/templa
 
 ---
 
-## Head-to-Head Model Decision Guides (11 Matchups)
+## Head-to-Head Model Decision Guides (17 Matchups)
+
+- **[Meta Muse Video 2 vs Google Veo 3.1](https://prompts.aigcultra.com/compare/muse-video-2-vs-google-veo-3-1)** — 30s Audio Continuity vs 8s Cinema Realism
+- **[Meta Muse Video 2 vs Seedance 2.6](https://prompts.aigcultra.com/compare/muse-video-2-vs-seedance-2-6)** — $0.08/s Long Takes vs 50-Ref 4K Ads
+- **[Kling 4.5 vs Seedance 2.6](https://prompts.aigcultra.com/compare/kling-4-5-vs-seedance-2-6)** — 45s Multi-Shot Physics vs `@Image1/@Video1` Ad Cuts
+- **[Kling 4.5 vs HappyWan (Wan 4.0)](https://prompts.aigcultra.com/compare/kling-4-5-vs-happywan-wan-4)** — 45s Showdown: Lip-Sync Drama vs 70-Ref Casts
+- **[MiniMax H3 vs Seedance 2.6](https://prompts.aigcultra.com/compare/minimax-h3-vs-seedance-2-6)** — Open-Weight 2K Omni vs 50-Ref Flagship 4K
+- **[Google Gemini Omni vs Google Veo 3.1](https://prompts.aigcultra.com/compare/gemini-omni-vs-google-veo-3-1)** — Conversational Multi-Turn Edits vs Studio Cinema
 
 - **[HappyWan (Wan 4.0) vs FLUX 3.1 Video](https://prompts.aigcultra.com/compare/happywan-vs-flux-3-1-video)** — Dec 2026 Showdown
 - **[Kling AI (2.6 / 3.0) vs Google Veo 3.1](https://prompts.aigcultra.com/compare/kling-vs-google-veo-3-1)** — Cinema & Realism
