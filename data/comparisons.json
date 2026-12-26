@@ -78,7 +78,7 @@
       {
         "dimension": "Clip Duration Window",
         "aValue": "5 – 10 seconds",
-        "bValue": "4, 6 or 8 seconds",
+        "bValue": "4 – 8 seconds",
         "winner": "Kling allows slightly longer 10s action arcs"
       },
       {
@@ -232,7 +232,7 @@
       {
         "dimension": "Max Clip Length",
         "aValue": "5 – 20 seconds",
-        "bValue": "4, 6 or 8 seconds",
+        "bValue": "4 – 8 seconds",
         "winner": "FLUX 3.1 delivers 2.5× longer 4K shots"
       },
       {
@@ -437,7 +437,7 @@
     "rows": [
       {
         "dimension": "Single-Pass Duration",
-        "aValue": "4, 6 or 8 seconds",
+        "aValue": "4 – 8 seconds",
         "bValue": "2 – 45 seconds",
         "winner": "HappyWan shoots 5.6× longer unbroken scenes"
       },
@@ -565,7 +565,323 @@
     "faq": [
       {
         "question": "Which model is best for fashion TikTok Shop ads?",
-        "answer": "Use Seedance 2.0 for the first 3-second multi-outfit whip-pan hook, then cut to FLUX 3.1 Video 4K close-ups to prove real fabric texture and stitch quality."
+        "answer": "Use Seedance 2.6 for the first 3-second multi-outfit whip-pan hook, then cut to FLUX 3.1 Video 4K close-ups to prove real fabric texture and stitch quality."
+      }
+    ]
+  },
+  {
+    "slug": "muse-video-2-vs-google-veo-3-1",
+    "modelA": "muse-2",
+    "modelB": "veo-3-1",
+    "title": "Meta Muse Video 2 vs Google Veo 3.1",
+    "badge": "Dec 2026 Audio Showdown",
+    "seoTitle": "Meta Muse Video 2 vs Google Veo 3.1 (Specs & Cost)",
+    "seoDescription": "Compare Meta Muse Video 2 (Dec 2026) vs Google Veo 3.1: 30s vs 8s clips, 720p vs 4K, 30 vs 3 references, $0.08/s vs $0.15–$0.40/s, and native audio prompt rules.",
+    "keywords": [
+      "muse video 2 vs veo 3.1",
+      "meta muse video 2 vs google veo 3",
+      "best native audio ai video model 2026",
+      "muse video 2 720p vs veo 4k"
+    ],
+    "tldrVerdict": "Pick Meta Muse Video 2 for 10–30s multi-shot acting, natural-language video editing, 30 multimodal references, and predictable $0.08/s pricing. Pick Google Veo 3.1 when you strictly need 1080p/4K theatrical sharpness and cinema-grade lighting.",
+    "rows": [
+      {
+        "dimension": "Single-Pass Duration",
+        "aValue": "4 – 30 seconds",
+        "bValue": "4, 6 or 8 seconds",
+        "winner": "Muse Video 2 wins long unbroken scenes (up to 3.75x longer)"
+      },
+      {
+        "dimension": "Max Resolution",
+        "aValue": "720p @ 24fps",
+        "bValue": "1080p / 4K Cinema",
+        "winner": "Veo 3.1 wins sharply on resolution & big-screen detail"
+      },
+      {
+        "dimension": "Multimodal Reference Cap",
+        "aValue": "Up to 30 (20 img / 5 vid / 5 aud)",
+        "bValue": "Up to 3 reference images (at 8s)",
+        "winner": "Muse Video 2 wins cast & audio-video referencing"
+      },
+      {
+        "dimension": "Native Audio & Editing",
+        "aValue": "Joint dialogue + SFX + music + natural-language video edit",
+        "bValue": "Cinema dialogue & acoustic realism (no direct NL video edit)",
+        "winner": "Muse Video 2 for editing & full score; Veo 3.1 for film acoustics"
+      },
+      {
+        "dimension": "API Cost / sec (3× Retry 8s)",
+        "aValue": "$0.08/s (~$1.92 for 3× 8s takes)",
+        "bValue": "$0.15–$0.40/s ($3.60–$9.60 for 3× 8s takes)",
+        "winner": "Muse Video 2 is 2x–5x cheaper per second"
+      }
+    ],
+    "promptShiftA": "Write Meta's 6-part director sheet with explicit consistency markers ('keep the yellow scarf texture unchanged'), timeline cuts ('At 5s, cut to...'), and quoted speech plus desired music/SFX (or explicitly request quiet room tone).",
+    "promptShiftB": "Focus on a tight single 8s beat with lens focal length, lighting motivation, under 16 spoken words, and explicit subtitle suppression ('no on-screen subtitles or watermarks').",
+    "faq": [
+      {
+        "question": "Is Meta Muse Video 2's 720p cap noticeable against Veo 3.1?",
+        "answer": "On mobile vertical Reels and TikTok, Muse Video 2's lighting and motion realism hold up well, though desktop/TV hero ads clearly benefit from Veo 3.1's native 1080p/4K clarity or a dedicated video upscaler."
+      },
+      {
+        "question": "Which model is better for multi-shot dialogue scenes?",
+        "answer": "Muse Video 2 lets you write an entire 15–30s multi-shot exchange in one pass at $0.08/s, while Veo 3.1 requires stitching 8s clips together."
+      }
+    ]
+  },
+  {
+    "slug": "muse-video-2-vs-seedance-2-6",
+    "modelA": "muse-2",
+    "modelB": "seedance-2",
+    "title": "Meta Muse Video 2 vs Seedance 2.6",
+    "badge": "30s Multimodal Battle",
+    "seoTitle": "Meta Muse Video 2 vs Seedance 2.6 Comparison (2026)",
+    "seoDescription": "Compare Meta Muse Video 2 vs ByteDance Seedance 2.6: 720p vs 4K, 30 vs 50 multimodal references, region editing, native audio, and prompt syntax.",
+    "keywords": [
+      "muse video 2 vs seedance 2.6",
+      "meta muse 2 vs dreamina seedance",
+      "30s ai video generator comparison 2026",
+      "multimodal reference video models"
+    ],
+    "tldrVerdict": "Pick Seedance 2.6 for native 4K sharpness, 50-asset @Image/@Video/@Audio control, and localized region editing. Pick Meta Muse Video 2 for flat $0.08/s acting, seamless final-frame extensions, and top leaderboard audio-visual alignment.",
+    "rows": [
+      {
+        "dimension": "Max Single-Pass Length",
+        "aValue": "4 – 30 seconds",
+        "bValue": "4 – 30 seconds",
+        "winner": "Tie — both hit 30s continuous passes"
+      },
+      {
+        "dimension": "Max Resolution",
+        "aValue": "720p @ 24fps",
+        "bValue": "Native 4K Flagship / 1080p Flash",
+        "winner": "Seedance 2.6 wins sharply on 4K output"
+      },
+      {
+        "dimension": "Reference Capacity",
+        "aValue": "30 (20 img / 5 vid / 5 aud)",
+        "bValue": "50 (30 img / 10 vid / 10 aud)",
+        "winner": "Seedance 2.6 supports deeper asset boards"
+      },
+      {
+        "dimension": "Video Editing Capability",
+        "aValue": "Natural-language restyle, swap & last-frame extension",
+        "bValue": "Localized region editing + shot extension",
+        "winner": "Tie — pick by global restyle (Muse) vs region mask (Seedance)"
+      },
+      {
+        "dimension": "Est. API Cost / sec",
+        "aValue": "$0.08/s flat",
+        "bValue": "$0.05 – $0.14/s (Flash to Flagship)",
+        "winner": "Seedance Flash wins low-cost drafts; Muse wins flat flagship pricing"
+      }
+    ],
+    "promptShiftA": "Lead with subject, action, consistency markers, and explicit audio/dialogue cues; avoid expecting dual start+end keyframe locks.",
+    "promptShiftB": "Place global visual style up front, map every uploaded asset explicitly with @Image1 / @Video1 / @Audio1 tags, and timestamp beats across [0-4s] / [4-12s].",
+    "faq": [
+      {
+        "question": "Which 30-second video model is better for paid performance ads?",
+        "answer": "Seedance 2.6 wins for high-resolution 4K product commercials with strict brand assets, while Muse Video 2 shines for authentic 15–30s character skits and fast voice-synced creative testing."
+      }
+    ]
+  },
+  {
+    "slug": "kling-4-5-vs-seedance-2-6",
+    "modelA": "kling",
+    "modelB": "seedance-2",
+    "title": "Kling 4.5 vs Seedance 2.6",
+    "badge": "Flagship Showdown",
+    "seoTitle": "Kling 4.5 vs Seedance 2.6 — 45s vs 4K & Prompt Guide",
+    "seoDescription": "Head-to-head comparison of Kuaishou Kling 4.5 (45s multi-shot, 10 keyframes) vs ByteDance Seedance 2.6 (4K, 50 multimodal refs, @Tag syntax).",
+    "keywords": [
+      "kling 4.5 vs seedance 2.6",
+      "kling 4.0 vs seedance 2.5",
+      "best chinese ai video model dec 2026",
+      "kling 45s vs seedance 30s"
+    ],
+    "tldrVerdict": "Pick Kling 4.5 for 45s multi-shot drama arcs, 10-keyframe precision, 480p Draft prototyping, and 18+ language lip-sync. Pick Seedance 2.6 for native 4K ad clarity, 50-asset @Image/@Video/@Audio mixing, and localized region editing.",
+    "rows": [
+      {
+        "dimension": "Max Single-Pass Duration",
+        "aValue": "3 – 45 seconds (4.5 Preview)",
+        "bValue": "4 – 30 seconds",
+        "winner": "Kling 4.5 wins longer continuous storytelling"
+      },
+      {
+        "dimension": "Resolution & Draft Tier",
+        "aValue": "480p Draft / 1080p / 4K HDR",
+        "bValue": "1080p Flash / Native 4K Flagship",
+        "winner": "Tie — both provide fast draft tiers + 4K"
+      },
+      {
+        "dimension": "Reference / Keyframe System",
+        "aValue": "Up to 10 keyframes + start/end locks",
+        "bValue": "Up to 50 multimodal refs (@Image/@Video/@Audio)",
+        "winner": "Kling for keyframe choreography; Seedance for huge asset boards"
+      },
+      {
+        "dimension": "Native Audio & Lip-Sync",
+        "aValue": "18+ languages stereo dialogue, SFX & music",
+        "bValue": "Joint ambient, foley, music & dialogue",
+        "winner": "Kling 4.5 edges ahead on multilingual lip-sync accuracy"
+      }
+    ],
+    "promptShiftA": "Write physical motion verbs, anchor stationary elements explicitly, specify one camera trajectory per beat, and validate blocking in 480p Draft Mode.",
+    "promptShiftB": "State global visual style first, assign explicit @Image1/@Video1/@Audio1 roles, and script whole-second beat transitions.",
+    "faq": [
+      {
+        "question": "Which model is better for AI short dramas (micro-dramas)?",
+        "answer": "Kling 4.5 excels at 30–45s continuous dialogue scenes with shot-reverse-shot coverage and lip-sync, while Seedance 2.6 excels when you need 15+ recurring visual/audio references bound via @Tags."
+      }
+    ]
+  },
+  {
+    "slug": "kling-4-5-vs-happywan-wan-4",
+    "modelA": "kling",
+    "modelB": "happywan",
+    "title": "Kling 4.5 vs HappyWan (Wan 4.0)",
+    "badge": "45s Endurance Battle",
+    "seoTitle": "Kling 4.5 vs HappyWan (Wan 4.0) — 45s Single-Pass Test",
+    "seoDescription": "Compare the two 45-second AI video giants: Kling 4.5 Preview (10 keyframes, 480p Draft, 18+ lang audio) vs Alibaba HappyWan Wan 4.0 (70 refs, 30+ languages).",
+    "keywords": [
+      "kling 4.5 vs happywan",
+      "kling 4.5 vs wan 4.0",
+      "45 second ai video model comparison",
+      "best long form ai video generator 2026"
+    ],
+    "tldrVerdict": "Pick HappyWan (Wan 4.0) when you need up to 70 omni-modal cast/prop assets and 30+ language dialogue. Pick Kling 4.5 when you need 10-keyframe camera precision, 480p Draft iteration, and heavyweight physical motion.",
+    "rows": [
+      {
+        "dimension": "Max Single-Pass Length",
+        "aValue": "3 – 45 seconds",
+        "bValue": "2 – 45 seconds",
+        "winner": "Tie — both lead the industry at 45s"
+      },
+      {
+        "dimension": "Reference Limit",
+        "aValue": "Up to 10 keyframes + subject locks",
+        "bValue": "Up to 70 (50 img / 10 vid / 10 aud)",
+        "winner": "HappyWan wins massive cast & world-building"
+      },
+      {
+        "dimension": "Prototyping Speed & Cost",
+        "aValue": "$0.05–$0.20/s (with 480p Draft Mode)",
+        "bValue": "$0.20/s Intl 1080p",
+        "winner": "Kling 4.5 wins cheaper draft iteration"
+      },
+      {
+        "dimension": "Multilingual Audio",
+        "aValue": "18+ languages lip-sync stereo",
+        "bValue": "30+ languages dialogue, SFX & music",
+        "winner": "HappyWan covers more global localization languages"
+      }
+    ],
+    "promptShiftA": "Lead with concrete physical verbs, constrain stationary props, and use 480p Draft Mode to test multi-shot blocking before 1080p export.",
+    "promptShiftB": "Use the 6-part plain-sentence schema with [0-15s]/[15-30s]/[30-45s] beats and explicitly write 'one continuous shot, no cuts' when locking a single take.",
+    "faq": [
+      {
+        "question": "Which 45s model handles large multi-character casts better?",
+        "answer": "HappyWan (Wan 4.0) supports up to 70 reference assets (50 images, 10 videos, 10 audio tracks), giving it the largest cast-locking budget of any 45-second model."
+      }
+    ]
+  },
+  {
+    "slug": "minimax-h3-vs-seedance-2-6",
+    "modelA": "hailuo",
+    "modelB": "seedance-2",
+    "title": "MiniMax H3 (Hailuo 3.0) vs Seedance 2.6",
+    "badge": "Open-Weight 2K vs 4K",
+    "seoTitle": "MiniMax H3 vs Seedance 2.6 — 2K Open-Weight vs 4K Cloud",
+    "seoDescription": "Compare MiniMax H3 (open-weight 2K, 12 omni-refs, stereo audio) vs ByteDance Seedance 2.6 (native 4K, 30s clips, 50 multimodal refs).",
+    "keywords": [
+      "minimax h3 vs seedance 2.6",
+      "hailuo 3 vs seedance 2.6",
+      "open weight video model vs seedance",
+      "minimax h3 2k comparison"
+    ],
+    "tldrVerdict": "Pick MiniMax H3 for open-weight self-hosting (ComfyUI/SGLang), expressive acting, low-cost 5–15s 2K clips, and instruction-based editing. Pick Seedance 2.6 for 30s sequences, native 4K commercial detail, and 50-asset @Tag workflows.",
+    "rows": [
+      {
+        "dimension": "Open Weights / Hosting",
+        "aValue": "Open-weight (local SGLang/ComfyUI + cloud API)",
+        "bValue": "Closed-source cloud (Dreamina / BytePlus)",
+        "winner": "MiniMax H3 wins self-hosting & privacy"
+      },
+      {
+        "dimension": "Resolution & Length",
+        "aValue": "Up to 2K (1440p @ 24fps) · 5–15s",
+        "bValue": "Native 4K · 4–30s",
+        "winner": "Seedance 2.6 wins 4K & 30s ceiling"
+      },
+      {
+        "dimension": "Omni-Reference Budget",
+        "aValue": "12 files (9 img / 3 vid / 3 aud)",
+        "bValue": "50 files (30 img / 10 vid / 10 aud)",
+        "winner": "Seedance 2.6 wins complex multi-asset projects"
+      },
+      {
+        "dimension": "Est. API Cost / sec",
+        "aValue": "$0.045 – $0.10/s (H3 Highspeed/Lite)",
+        "bValue": "$0.05 – $0.14/s",
+        "winner": "MiniMax H3 wins high-volume margin"
+      }
+    ],
+    "promptShiftA": "Anchor acting beats (expression -> reaction -> gesture), stay inside 9 images / 3 videos / 3 audio, and specify bracketed camera tags + stereo sound cues.",
+    "promptShiftB": "Front-load global visual style, bind @Image1/@Video1/@Audio1 tags explicitly, and segment 15–30s clips with whole-second timestamps.",
+    "faq": [
+      {
+        "question": "Can I self-host MiniMax H3 locally instead of paying cloud API credits?",
+        "answer": "Yes. MiniMax H3 is released as an open-weight omni-modal system supporting local deployment via SGLang, vLLM, diffusers, and ComfyUI alongside hosted API tiers."
+      }
+    ]
+  },
+  {
+    "slug": "gemini-omni-vs-google-veo-3-1",
+    "modelA": "gemini-omni",
+    "modelB": "veo-3-1",
+    "title": "Google Gemini Omni vs Google Veo 3.1",
+    "badge": "Google Ecosystem Guide",
+    "seoTitle": "Google Gemini Omni vs Veo 3.1 — When to Use Each",
+    "seoDescription": "Compare Google Gemini Omni (3–15s conversational multi-turn refinement, 360p-to-4K, 6 refs) vs Google Veo 3.1 (4–8s cinema single-pass, flagship dialogue).",
+    "keywords": [
+      "gemini omni vs veo 3.1",
+      "google gemini omni video vs veo 3",
+      "google flow gemini omni or veo",
+      "conversational video editing gemini omni"
+    ],
+    "tldrVerdict": "Pick Google Gemini Omni when you want conversational turn-by-turn edits, 3–15s length, up to 6 reference images, and cheap 360p/720p drafts before 4K upscaling. Pick Veo 3.1 for one-shot 8s theatrical lighting and acoustic dialogue polish.",
+    "rows": [
+      {
+        "dimension": "Workflow Style",
+        "aValue": "Conversational multi-turn generate, edit & extend",
+        "bValue": "Single-pass director prompt -> final cinema take",
+        "winner": "Gemini Omni for iterative direction; Veo 3.1 for single-shot polish"
+      },
+      {
+        "dimension": "Duration & Scaling",
+        "aValue": "3 – 15s · 360p/720p draft -> 1080p/4K upscale",
+        "bValue": "4, 6 or 8s · 1080p / 4K",
+        "winner": "Gemini Omni wins flexibility & longer beats"
+      },
+      {
+        "dimension": "Reference Images",
+        "aValue": "Up to 6 reference images + video/audio context",
+        "bValue": "Up to 3 reference images (8s standard)",
+        "winner": "Gemini Omni doubles visual reference capacity"
+      },
+      {
+        "dimension": "Est. API Cost / sec",
+        "aValue": "$0.10 – $0.30/s (drafts much cheaper)",
+        "bValue": "$0.15 – $0.40/s (Fast vs Standard)",
+        "winner": "Gemini Omni saves budget during multi-turn exploration"
+      }
+    ],
+    "promptShiftA": "Write a clean Turn-1 base scene anchored to a style frame, then issue single-variable conversational edits ('keep subject & camera locked; change lighting to rainy dusk') before upscaling.",
+    "promptShiftB": "Pack exact lens, lighting motivation, under-16-word spoken dialogue, and 'no on-screen subtitles' into one complete 8-second cinematography block.",
+    "faq": [
+      {
+        "question": "Should I start a Google Flow project with Gemini Omni or Veo 3.1?",
+        "answer": "Start in Gemini Omni at 360p/720p when exploring composition, wardrobe, or multi-shot continuity across turns; switch to Veo 3.1 for flagship 8s spoken hero shots needing peak cinema acoustics."
       }
     ]
   }

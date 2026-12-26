@@ -36,7 +36,7 @@ The films are by [@fadeaway2024](https://x.com/fadeaway2024/status/2134981804453
 
 Group rows by `scene_id`. Use `view_prompt` to open the exact clip, `start_image` and `prompt` to reproduce the input, and `generate_url` to visit the matching provider. External generation may cost money. Each `video_url` links to a resized, silent MP4, and `poster_url` links to an extracted frame. The index links to the original videos and records their dimensions, durations, source rows, dataset revisions, pair sides and SHA-256 checksums. The media stay on their hosts.
 
-**Attribution.** Rapidata · [Scene-relative camera movement](https://huggingface.co/datasets/Rapidata/image-to-video-relative-camera-movement-human-feedback-benchmark/tree/2ba6eb674ad7a55ae11c4cf6a2555898c3e7f8b2) (Vikat et al., 2026, [DOI](https://doi.org/10.57967/hf/10988)) · Giger et al. (2026) · [Realism](https://huggingface.co/datasets/Rapidata/image-to-video-realism-human-feedback-benchmark/tree/74606a530cb46cea485c0ba5e9f91b482392787c) · [Camera movement](https://huggingface.co/datasets/Rapidata/image-to-video-camera-movement-human-feedback-benchmark/tree/0d80d310babd6b3ab59b2e98076f42d72f9dfcbd) · [Robot manipulation](https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark/tree/5320c25548ae6bc560a9e50b7c3e08157c2dd5e3). The benchmark data and annotations are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected examples, added titles and categories, and preserved the original prompts. Model outputs remain subject to provider terms. Camera study inputs retain [Pexels](https://www.pexels.com/license/) and [Pixabay](https://pixabay.com/service/license-summary/) terms. Robotics inputs come from [NVIDIA DreamGen Bench](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Eval) (Jang et al., 2025). The 60 editable templates below are separate.
+**Attribution.** Rapidata · [Scene-relative camera movement](https://huggingface.co/datasets/Rapidata/image-to-video-relative-camera-movement-human-feedback-benchmark/tree/2ba6eb674ad7a55ae11c4cf6a2555898c3e7f8b2) (Vikat et al., 2026, [DOI](https://doi.org/10.57967/hf/10988)) · Giger et al. (2026) · [Realism](https://huggingface.co/datasets/Rapidata/image-to-video-realism-human-feedback-benchmark/tree/74606a530cb46cea485c0ba5e9f91b482392787c) · [Camera movement](https://huggingface.co/datasets/Rapidata/image-to-video-camera-movement-human-feedback-benchmark/tree/0d80d310babd6b3ab59b2e98076f42d72f9dfcbd) · [Robot manipulation](https://huggingface.co/datasets/Rapidata/image-to-video-robot-manipulation-human-feedback-benchmark/tree/5320c25548ae6bc560a9e50b7c3e08157c2dd5e3). The benchmark data and annotations are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected examples, added titles and categories, and preserved the original prompts. Model outputs remain subject to provider terms. Camera study inputs retain [Pexels](https://www.pexels.com/license/) and [Pixabay](https://pixabay.com/service/license-summary/) terms. Robotics inputs come from [NVIDIA DreamGen Bench](https://huggingface.co/datasets/nvidia/PhysicalAI-Robotics-GR00T-Eval) (Jang et al., 2025). The 68 editable template prompts below are separate.
 
 For [Veo 3.1 standard](https://docs.cloud.google.com/gemini/platform/models/veo/3-1-generate), use 16:9 or 9:16 and 4, 6 or 8 seconds. Asset reference images require 8 seconds. The HappyWan estimate uses [Alibaba Cloud International 1080p](https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885) at $0.20 per output second, excluding video inputs. Other prices are planning examples.
 
@@ -62,44 +62,52 @@ Most AI video rerolls happen because creators copy-paste one prompt verbatim acr
 
 ---
 
-## December 2026 Frontier Models Expansion (Meta Muse Video 2 · Kling 4.5 · Seedance 2.6 · MiniMax H3 · Gemini Omni)
+## Complete 8-Model Constraint & Cost Matrix (December 2026)
 
-| Model | Single-Pass Duration | Resolution | Multimodal Reference Budget | Audio & Key Differentiator | Interactive Guide |
-|---|---|---|---|---|---|
-| **Meta Muse Video 2** | `4 – 30s` | `720p @ 24fps` (6 ratios) | Up to `30` (20 img / 5 vid / 5 aud) | Joint dialogue/SFX/music, final-frame continuation, `~$0.08/s` | [Muse Video 2 Guide →](https://prompt.aigcultra.com/models/meta-muse-video-2) |
-| **Kling AI (4.5 / 4.0)** | `3 – 45s` (4.5) / `3 – 30s` (4.0) | `480p Draft / 1080p / 4K HDR` | Up to `10` keyframes + 16k-token script | 18+ language lip-sync stereo audio, multi-shot drama | [Kling 4.5 / 4.0 Guide →](https://prompt.aigcultra.com/models/kling-ai-video) |
-| **Seedance (2.6 / 2.5)** | `4 – 30s` | `Native 4K Flagship / 1080p Flash` | Up to `50` (`@Image1`/`@Video1`/`@Audio1`) | Joint audio-video + region editing for commercial ad cuts | [Seedance 2.6 Guide →](https://prompt.aigcultra.com/models/seedance-2-0) |
-| **MiniMax H3 (Hailuo 3.0)** | `5 – 15s` | `2K (1440p @ 24fps)` | Up to `12` (9 img / 3 vid / 3 aud) | Open-weight omni-modal (ComfyUI / SGLang / vLLM) + stereo audio | [MiniMax H3 Guide →](https://prompt.aigcultra.com/models/hailuo-minimax) |
-| **Google Gemini Omni** | `3 – 15s` | `360p / 720p / 1080p / 4K` | Up to `6` images + video/audio | Native audio & conversational multi-turn edit/extension | [Gemini Omni Guide →](https://prompt.aigcultra.com/models/gemini-omni-video) |
-
-**New December 2026 Prompt Blueprints:**
-- [Meta Muse Video 2 30s Native Audio Scene](https://prompt.aigcultra.com/templates/muse-video-2-30s-native-audio-scene)
-- [Seedance 2.6 4K Multimodal `@Image1`/`@Video1` Ad Cut](https://prompt.aigcultra.com/templates/seedance-2-6-multimodal-ad-cut)
-- [Kling 4.5 45s Multi-Shot Lip-Sync Drama](https://prompt.aigcultra.com/templates/kling-4-5-45s-multi-shot-drama)
-- [MiniMax H3 2K Omni-Reference & Video Edit](https://prompt.aigcultra.com/templates/minimax-h3-2k-omni-reference-edit)
-
----
-
-## Classic 6-Model Constraint & Cost Matrix
-
-| Metric | HappyWan (Wan 4.0) | FLUX 3.1 Video | Kling AI (2.6 / 3.0) | Google Veo 3.1 | Seedance 2.0 | Hailuo AI (MiniMax) |
-|---|---|---|---|---|---|---|
-| **Vendor** | Alibaba | Black Forest Labs | Kuaishou | Google DeepMind | ByteDance | MiniMax |
-| **Single-Pass Duration** | `2 – 45s` | `5 – 20s` | `5 – 10s` | `4, 6 or 8s` | `5 – 12s` | `6 – 10s` |
-| **Max Resolution** | `1080p` | `4K Ultra HD` | `1080p / 4K Pro` | `1080p / 4K` | `1080p` | `1080p` |
-| **Reference Cap** | `Up to 70` (50/10/10) | `1 – 8 mixed` | `Up to 4 + Keyframes` | `Up to 3 asset images at 8s` | `1 – 4` | `1 – 3 Subject Ref` |
-| **Native Audio** | 30+ Lang Dialogue + SFX (On) | Synced SFX/Audio (On) | Optional (`+30–50%` cost) | Cinema Dialogue + Foley (On) | Beat-Aware SFX (On) | Optional / Dub-Friendly |
-| **Est. API Cost / sec** | `$0.20 Intl 1080p` | `$0.08 – $0.22` | `$0.05 – $0.20` | `$0.15 – $0.40` | `$0.05 – $0.12` | `$0.045 – $0.09` |
-| **Core Superpower** | 45s Story & Huge Casts | 4K Product & ~2.4× Speed | Real Physics & Keyframes | Film Lighting & Speech | 9:16 Transitions & Rhythm | Acting, 2D Drama & Value |
-| **Model Prompt Guide** | [Builder →](https://prompt.aigcultra.com/models/happywan-wan-4) | [Builder →](https://prompt.aigcultra.com/models/flux-3-1-video) | [Builder →](https://prompt.aigcultra.com/models/kling-ai-video) | [Builder →](https://prompt.aigcultra.com/models/google-veo-3-1) | [Builder →](https://prompt.aigcultra.com/models/seedance-2-0) | [Builder →](https://prompt.aigcultra.com/models/hailuo-minimax) |
+| Model | Vendor | Single-Pass Duration | Max Resolution | Reference Cap | Native Audio | Est. API Cost / sec | Interactive Guide |
+|---|---|---|---|---|---|---|---|
+| **Meta Muse Video 2** | Meta | `4 – 30s` | `720p @ 24fps` | Up to `30` (20 img / 5 vid / 5 aud) | Joint dialogue/SFX/music (On) | `~$0.08` | [Builder →](https://prompt.aigcultra.com/models/meta-muse-video-2) |
+| **Kling AI (4.5 / 4.0)** | Kuaishou | `3 – 45s` | `480p / 1080p / 4K HDR` | Up to `10` keyframes + 16k script | 18+ lang lip-sync (Optional) | `$0.05 – $0.20` | [Builder →](https://prompt.aigcultra.com/models/kling-ai-video) |
+| **Seedance 2.6** | ByteDance | `4 – 30s` | `Native 4K / 1080p Flash` | Up to `50` (`@Image1`/`@Video1`/`@Audio1`) | Joint audio-video (On) | `$0.05 – $0.14` | [Builder →](https://prompt.aigcultra.com/models/seedance-2-0) |
+| **HappyWan (Wan 4.0)** | Alibaba | `2 – 45s` | `1080p` | Up to `70` (50 img / 10 vid / 10 aud) | 30+ lang dialogue + SFX (On) | `$0.20 Intl 1080p` | [Builder →](https://prompt.aigcultra.com/models/happywan-wan-4) |
+| **Google Veo 3.1** | Google DeepMind | `4, 6 or 8s` | `1080p / 4K` | Up to `3` asset images (at 8s) | Cinema dialogue + foley (On) | `$0.15 – $0.40` | [Builder →](https://prompt.aigcultra.com/models/google-veo-3-1) |
+| **FLUX 3.1 Video** | Black Forest Labs | `5 – 20s` | `4K Ultra HD` | `1 – 8` mixed | Synced SFX/audio (On) | `$0.08 – $0.22` | [Builder →](https://prompt.aigcultra.com/models/flux-3-1-video) |
+| **MiniMax H3 (Hailuo 3.0)** | MiniMax | `5 – 15s` | `2K (1440p @ 24fps)` | Up to `12` (9 img / 3 vid / 3 aud) | Open-weight stereo audio (On) | `$0.045 – $0.10` | [Builder →](https://prompt.aigcultra.com/models/hailuo-minimax) |
+| **Google Gemini Omni** | Google DeepMind | `3 – 15s` | `360p – 4K` | Up to `6` images + video/audio | Native audio + multi-turn edit (On) | `$0.10 – $0.30` | [Builder →](https://prompt.aigcultra.com/models/gemini-omni-video) |
 
 ---
 
 ## Quick Syntax Patterns (Copy-Paste Skeletons)
 
-See [guides/model-syntax-cheatsheet.md](guides/model-syntax-cheatsheet.md) for the **same scene translated across all 6 models** plus failure-mode fixes.
+See [guides/model-syntax-cheatsheet.md](guides/model-syntax-cheatsheet.md) for the **same scene translated across all 8 models** plus failure-mode fixes.
 
-### 1. HappyWan (Wan 4.0) — 6-Part Plain Sentences + Timed Beats
+### 1. Meta Muse Video 2 — Continuity-First 30s Scene Sheet
+```text
+Subject & Location: [Subject @image1 + grounded environment].
+Action: [Continuous physical action across the take].
+Timeline & Cuts: [0-10s] Beat 1 -> [10-20s] Beat 2 -> [20-30s] Beat 3.
+Camera Movement: [Steady trajectory, keeping view level].
+Audio & Soundscape: [Dialogue / foley / explicit "no background music"].
+Consistency & Look: [Lock wardrobe, lighting, and surface textures across cuts].
+```
+
+### 2. Kling AI (4.5 / 4.0) — Action-Forward Physical Weight
+```text
+[Subject @image1], [clear physical action with weight & inertia], set in [environment].
+Camera motion: [explicit speed & trajectory, e.g. slow 35mm parallel tracking].
+Lighting & Physics: [motivated reflections, stable natural limb motion, realistic gravity].
+```
+*(Tip: keep native audio OFF during early motion checks to save ~30–50% on API credits.)*
+
+### 3. Seedance 2.6 — Explicit Timestamp Beats + 9:16 Safe Zone
+```text
+[9:16 Shot · 10s] [Subject @image1] in [Shot 1 setting].
+Motion & Beat: [0-4s] Beat 1 -> [4-7s] Transition cue -> [7-10s] Reveal in [Shot 2 setting].
+Camera Choreography: [Snappy push-in -> whip-pan match-cut -> orbital reveal].
+Rhythmic Audio: [Swoosh transition SFX + beat drop].
+```
+
+### 4. HappyWan (Wan 4.0) — 6-Part Plain Sentences + Timed Beats
 ```text
 Subject: [Who + @image1 wardrobe/identity].
 Setting: [Where + @image2 plate].
@@ -109,23 +117,7 @@ Audio: [Dry close-mic speech / language / "no background music" / specific foley
 Look: [35mm lighting, textures, color grade].
 ```
 
-### 2. FLUX 3.1 Video — Dense Surface Physics + Tight 1–8 Refs
-```text
-[Subject + @image1] in [minimalist setting]. [Concrete physical interaction: water refraction, fabric weight, compression].
-Camera & Framing: [100mm macro orbital slider / 9:16 gimbal] keeping exact logo/typography intact.
-Audio: [Clean synchronized physical foley, subtle room tone].
-[4K studio rim lighting, true material textures, 8s].
-```
-
-### 3. Kling AI (2.6 / 3.0) — One Physical Action Arc per 5–10s Clip
-```text
-[Subject @image1], [single clear physical action with weight & inertia], set in [environment].
-Camera motion: [explicit speed & trajectory, e.g. slow 35mm parallel tracking].
-Lighting & Physics: [motivated reflections, stable natural limb motion, realistic gravity].
-```
-*(Tip: keep native audio OFF during early motion checks to save ~30–50% on API credits.)*
-
-### 4. Google Veo 3.1 — Cinematographer Blocks + Subtitle Suppression
+### 5. Google Veo 3.1 — Cinematographer Blocks + Subtitle Suppression
 ```text
 [Cinematography] [Lens, shot scale, depth of field, aspect ratio].
 [Subject & Performance] [Actor + subtle physical acting cue].
@@ -134,23 +126,33 @@ Lighting & Physics: [motivated reflections, stable natural limb motion, realisti
 [Visual Grade] [Filmic lighting, clean cinematic frame, no on-screen subtitles or watermarks].
 ```
 
-### 5. Seedance 2.0 — Explicit Transition Verbs + 9:16 Safe Zone
+### 6. FLUX 3.1 Video — Dense Surface Physics + Tight 1–8 Refs
 ```text
-[9:16 Dynamic Cut · 10s] [Subject @image1] in [Shot 1 setting]; at 3s [physical wipe/snap cue] triggers seamless whip-pan match-cut into [Shot 2 setting].
-Camera Choreography: [Snappy push-in -> hand-wipe whip-pan -> orbital reveal].
-Rhythmic Audio: [Swoosh transition SFX + beat drop].
+[Subject + @image1] in [minimalist setting]. [Concrete physical interaction: water refraction, fabric weight, compression].
+Camera & Framing: [100mm macro orbital slider / 9:16 gimbal] keeping exact logo/typography intact.
+Audio: [Clean synchronized physical foley, subtle room tone].
+[4K studio rim lighting, true material textures, 8s].
 ```
 
-### 6. Hailuo AI (MiniMax 2.3 / H3) — Bracket Camera + 3-Beat Micro-Acting
+### 7. MiniMax H3 (Hailuo 3.0) — Token-0 Bracket Camera + 2K Omni Focus
 ```text
 [Push in] [Character @image1 with repeated outfit colors] in [setting].
 Character Acting: [Initial expression] -> [reaction beat] -> [punchline gesture].
-Art Direction: [Polished 2D cel animation / watercolor wash, consistent ink lines, zero 3D plastic shading].
+Art Direction: [Polished 2D cel animation / 2K @ 24fps studio photography, consistent lighting].
+Stereo Audio: [Crisp foley or clean silent export].
+```
+
+### 8. Google Gemini Omni — Style-First Anchor + Spatial Continuity Lock
+```text
+Style Frame & Look: [Visual style, palette, lens look anchored first].
+Scene Progression: [Concrete spatial path or subject evolution preserving starting geometry].
+Shot Sequence: [Single smooth camera move holding the view level].
+Native Audio: [Ambient foley + speech, no unwanted music].
 ```
 
 ---
 
-## 30 Production Prompt Blueprints (60 Examples)
+## 34 Production Prompt Blueprints (68 Examples)
 
 Full copy-ready prompts are available in **[prompts/templates.md](prompts/templates.md)** and machine-readable JSON in **[data/templates.json](data/templates.json)**.
 
@@ -186,6 +188,10 @@ Full copy-ready prompts are available in **[prompts/templates.md](prompts/templa
 | 28 | [3D Blind-Box Toy](prompts/templates.md#hailuo-3d-blind-box-toy-animation) | Animation & Short Drama | Hailuo / MiniMax | [Open →](https://prompt.aigcultra.com/templates/hailuo-3d-blind-box-toy-animation) |
 | 29 | [Comedy Pet Reaction](prompts/templates.md#hailuo-comedy-pet-reaction-skit) | Viral Social Memes | Hailuo / MiniMax | [Open →](https://prompt.aigcultra.com/templates/hailuo-comedy-pet-reaction-skit) |
 | 30 | [Sci-Fi Film Trailer](prompts/templates.md#veo-3-1-sci-fi-movie-trailer) | Cinema & Dialogue | Google Veo 3.1 | [Open →](https://prompt.aigcultra.com/templates/veo-3-1-sci-fi-movie-trailer) |
+| 31 | [Muse 2 30s Audio Scene](prompts/templates.md#muse-video-2-30s-native-audio-scene) | Long-Form Narrative | Meta Muse Video 2 | [Open →](https://prompt.aigcultra.com/templates/muse-video-2-30s-native-audio-scene) |
+| 32 | [Seedance 2.6 4K Ad Cut](prompts/templates.md#seedance-2-6-multimodal-ad-cut) | E-Commerce & Ads | Seedance 2.6 | [Open →](https://prompt.aigcultra.com/templates/seedance-2-6-multimodal-ad-cut) |
+| 33 | [Kling 4.5 45s Drama](prompts/templates.md#kling-4-5-45s-multi-shot-drama) | Cinema & Dialogue | Kling 4.5 / 4.0 | [Open →](https://prompt.aigcultra.com/templates/kling-4-5-45s-multi-shot-drama) |
+| 34 | [MiniMax H3 2K Edit](prompts/templates.md#minimax-h3-2k-omni-reference-edit) | Cinema & VFX | MiniMax H3 | [Open →](https://prompt.aigcultra.com/templates/minimax-h3-2k-omni-reference-edit) |
 
 ---
 
@@ -220,7 +226,7 @@ Check clip duration, reference caps, native audio pitfalls, and one-take and thr
 # Validate a single model plan
 node scripts/validate-prompt.mjs --model happywan --duration 35 --images 4 --videos 1 --audio-refs 1 --audio
 
-# Compare fit & estimated three-take cost across all 6 models at once
+# Compare fit & estimated three-take cost across all 8 models at once
 node scripts/validate-prompt.mjs --compare --duration 10 --images 3
 ```
 
@@ -229,15 +235,18 @@ node scripts/validate-prompt.mjs --compare --duration 10 --images 3
 ## Repository Structure
 
 ```text
-├── README.md                          # Quick reference matrix & skeletons
+├── README.md                          # Gallery index, 8-model matrix & quick skeletons
+├── gallery.csv / gallery.jsonl        # 167 audited image-to-video examples (90 prompts, 56 comparisons)
+├── matched-pairs.csv                  # 33 matched Kling 4.0 vs Gemini Omni 1.2 Flash video pairs
+├── song.csv / song.jsonl              # 8 Song Dynasty Aesthetics bilingual film studies
 ├── guides/
-│   └── model-syntax-cheatsheet.md     # Same scene rewritten across all 6 models + cost pitfalls
+│   └── model-syntax-cheatsheet.md     # Same scene rewritten across all 8 models + cost pitfalls
 ├── prompts/
-│   └── templates.md                   # All 15 production blueprints (30 copy-paste prompts)
+│   └── templates.md                   # All 34 production blueprints (68 copy-paste prompts)
 ├── data/
-│   ├── models.json                    # Machine-readable specs for all 6 models
-│   ├── templates.json                 # Structured 15-template dataset (presets + examples + tips)
-│   └── comparisons.json               # 5 head-to-head comparison datasets
+│   ├── models.json                    # Machine-readable specs for all 8 models
+│   ├── templates.json                 # Structured 34-template dataset (presets + examples + tips)
+│   └── comparisons.json               # 17 head-to-head comparison datasets
 ├── scripts/
 │   └── validate-prompt.mjs            # Zero-dependency Node.js pre-flight validator & cost table
 ├── CONTRIBUTING.md

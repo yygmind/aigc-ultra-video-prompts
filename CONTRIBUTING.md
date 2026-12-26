@@ -14,11 +14,13 @@ Contributions of tested, production-ready AI video prompt blueprints, syntax dis
 
 ## Ideas for PRs
 
+- Tested 30s single-pass continuity & audio prompts for **Meta Muse Video 2**
+- Deterministic multi-shot & lip-sync drama prompts for **Kling 4.5 / 4.0**
+- Explicit timestamp-beat & `@Image1`/`@Video1` ad cuts for **Seedance 2.6**
 - Tested multi-shot beat patterns for **HappyWan (Wan 4.0)** 30–45s scenes
 - Packaging & typography lock prompts for **FLUX 3.1 Video** 4K commercials
-- Deterministic start/end keyframe prompts for **Kling AI (2.6 / 3.0)**
 - Natural spoken dialogue templates (<18 words) for **Google Veo 3.1**
-- Kinetic 9:16 transition prompts for **Seedance 2.0**
-- Expressive 2D cel & character comedy beats for **Hailuo AI (MiniMax 2.3 / H3)**
+- Token-0 bracket camera & 2K omni-reference prompts for **MiniMax H3 (Hailuo 3.0)**
+- Multi-turn conversational edit & camera-path prompts for **Google Gemini Omni**
 
-Want to test or adapt a prompt across all 6 models interactively? Try the free browser studio at [prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter).
+Want to test or adapt a prompt across all 8 models interactively? Try the free browser studio at [prompt.aigcultra.com/converter](https://prompt.aigcultra.com/converter).

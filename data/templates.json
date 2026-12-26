@@ -1396,5 +1396,212 @@
       "Keep trailer narration under 15 words and explicitly add 'no on-screen titles, subtitles, or watermarks' — otherwise Veo 3.1 loves generating fake movie title cards.",
       "Always prototype monumental camera moves on Veo 3.1 Fast ($0.15/s) before upgrading winning takes to Veo Standard ($0.40/s)."
     ]
+  },
+  {
+    "slug": "muse-video-2-30s-native-audio-scene",
+    "title": "Meta Muse Video 2 30s Native Audio & Continuity Prompt",
+    "shortName": "Muse 2 30s Audio Scene",
+    "category": "Long-Form Narrative",
+    "badge": "Muse Video 2 · Dec 2026",
+    "recommendedModel": "muse-2",
+    "url": "https://prompt.aigcultra.com/templates/muse-video-2-30s-native-audio-scene",
+    "summary": "Use Meta's 6-part director sheet—subject, action, camera, consistency markers, timed cuts, and quoted sound cues—to nail 15–30s Muse Video 2 scenes at $0.08/s.",
+    "preset": {
+      "model": "muse-2",
+      "durationSec": 16,
+      "aspectRatio": "16:9",
+      "continuousShot": false,
+      "subject": "A small handcrafted wool-felt red fox (@image1) wearing a knitted mustard-yellow scarf with stitched button eyes",
+      "setting": "A softly snowing twilight pine forest clearing with a warm glowing miniature wooden cabin out of focus in the background",
+      "action": "The felt fox shakes fresh snowflakes from its ears, looks up curiously as a single snowflake lands on its nose, and trots gently toward the glowing lantern path",
+      "camera": "Begins on a tactile macro close-up slowly pushing in, then cuts smoothly at 8 seconds to a low tracking side shot following the fox through shallow snow",
+      "audio": "Soft winter wind chimes ringing gently in the distance, delicate crunch of tiny felt paws in fresh snow, quiet warm celesta motif, no spoken dialogue",
+      "look": "Handcrafted stop-motion miniature cinematography, warm amber cabin bounce against cool twilight blue snow, shallow macro depth of field, keep the wool-felt fiber texture and yellow scarf weave identical throughout",
+      "imageRefs": 2,
+      "videoRefs": 0,
+      "audioRefs": 1,
+      "shots": [
+        {
+          "timeRange": "0–8s",
+          "description": "Macro close-up as the felt fox shakes snow from its ears and blinks when a snowflake lands on its nose."
+        },
+        {
+          "timeRange": "8–16s",
+          "description": "At 8 seconds, cut to a low side tracking shot as the fox steps along the lantern-lit snow path toward the cabin."
+        }
+      ]
+    },
+    "copyExamples": [
+      {
+        "label": "16s Handcrafted Stop-Motion Winter Scene (Muse Video 2)",
+        "model": "muse-2",
+        "duration": "16s",
+        "prompt": "Subject & Location: A handcrafted wool-felt red fox (@image1) wearing a knitted mustard-yellow scarf in a softly snowing twilight pine forest with a warm glowing cabin in the distance. Action: The fox shakes snow from its ears, pauses as a snowflake lands softly on its nose, and trots toward the lantern path. Timeline & Cuts: [0-8s] Tactile macro close-up pushing in slowly on the fox's face. [8-16s] At 8 seconds, cut to a low tracking side shot following the fox across fresh snow. Dialogue & Sound Effects: Delicate wind chimes in the background, soft crunch of tiny paws in snow, gentle celesta notes, no voiceover. Consistency & Look: Authentic stop-motion miniature optics, shallow depth of field; keep the felt fiber texture and yellow scarf weave completely consistent throughout. (16:9, 16s)."
+      },
+      {
+        "label": "20s Live-Action Cafe Dialogue & Cutback (Muse Video 2)",
+        "model": "muse-2",
+        "duration": "20s",
+        "prompt": "Subject & Location: Two friends (@image1, @image2) seated across a rain-streaked corner cafe booth with ceramic mugs and warm pendant lamps. Action: The woman slides a folded vintage postcard across the table while the man unfolds it with quiet disbelief. Timeline & Cuts: [0-9s] Over-the-shoulder medium close-up on the woman speaking softly. [9-20s] At 9 seconds, cut to a reverse close-up on the man reacting as rain streaks past the glass. Dialogue & Sound Effects: Woman says warmly, 'You forgot you mailed this ten years ago.' Man chuckles softly, 'Wait—did it actually arrive today?' Soft espresso steam hiss, muted rain on window glass, no background music. Consistency & Look: Natural 35mm indie film lighting; keep wardrobe, ceramic mugs, and postcard placement consistent across both angles. (16:9, 20s)."
+      }
+    ],
+    "proTips": [
+      "Always include explicit consistency markers ('keep the felt texture and scarf weave identical throughout') — Meta's prompt guide specifically highlights them for multi-shot stability.",
+      "Specify exact sound exclusions ('no background music') whenever you want pure dialogue and room tone, because Muse Video 2 generates audio by default."
+    ]
+  },
+  {
+    "slug": "seedance-2-6-multimodal-ad-cut",
+    "title": "Seedance 2.6 4K Multimodal @Image1/@Video1 Commercial Prompt",
+    "shortName": "Seedance 2.6 4K Ad",
+    "category": "E-Commerce & Ads",
+    "badge": "Seedance 2.6 · 50 Refs",
+    "recommendedModel": "seedance-2",
+    "url": "https://prompt.aigcultra.com/templates/seedance-2-6-multimodal-ad-cut",
+    "summary": "Front-load global luxury style, bind @Image1 SKU + @Video1 camera motion + @Audio1 rhythm, and validate on Seedance 2.6 Flash before rendering native 4K.",
+    "preset": {
+      "model": "seedance-2",
+      "durationSec": 12,
+      "aspectRatio": "16:9",
+      "continuousShot": true,
+      "subject": "A brushed-titanium mechanical chronograph watch (@Image1) with crisp sapphire crystal reflections and legible metallic dial indices",
+      "setting": "A dark wet black obsidian monolith studio plinth with a sculptural ribbon of molten liquid gold suspended in dark atmospheric mist",
+      "action": "The watch levitates effortlessly as a luminous arc of liquid gold sweeps behind the bezel in silky slow motion while microscopic gold droplets catch crisp rim highlights",
+      "camera": "Follow the sweeping 180-degree orbital slider velocity from @Video1 (ignore the reference video's original background), finishing locked dead-center on the watch dial",
+      "audio": "Sync visual motion peaks to the percussive pulse of @Audio1: deep sub-bass shimmer, crisp metallic watch tick resonance, subtle liquid gold swoosh",
+      "look": "Ultra-sharp native 4K luxury watch commercial cinematography, controlled studio softbox rim lighting, deep obsidian blacks, zero label distortion or text artifacts",
+      "imageRefs": 3,
+      "videoRefs": 1,
+      "audioRefs": 1,
+      "shots": [
+        {
+          "timeRange": "0–5s",
+          "description": "Low-angle macro sweep along the wet obsidian slab revealing the levitating titanium case."
+        },
+        {
+          "timeRange": "5–12s",
+          "description": "Smooth 180-degree orbital arc as molten gold ribbons curl behind the bezel and settle into a crisp hero packshot."
+        }
+      ]
+    },
+    "copyExamples": [
+      {
+        "label": "12s Native 4K Watch Commercial (@Image1 + @Video1 + @Audio1)",
+        "model": "seedance-2",
+        "duration": "12s",
+        "prompt": "[16:9 · 12s · Native 4K Commercial Style] Ultra-sharp dark luxury studio cinematography, crisp rim highlights, deep obsidian shadows. Subject: Brushed-titanium mechanical chronograph watch (@Image1) hovering above wet black obsidian stone. Motion & Beat: [0-5s] Slow low-angle macro glide along the reflective obsidian surface as fine mist parts. [5-12s] A sculptural ribbon of molten liquid gold arcs smoothly behind the watch bezel in slow motion before settling into a centered hero frame. Camera Choreography: Inherit the smooth orbital slider acceleration from @Video1 while ignoring its original background. Rhythmic Audio: Sync motion peaks to @Audio1 with crisp mechanical tick resonance and subtle liquid gold shimmer."
+      },
+      {
+        "label": "10s 9:16 Sneaker Streetwear Ad (Seedance 2.6 Flash Draft)",
+        "model": "seedance-2",
+        "duration": "10s",
+        "prompt": "[9:16 · 10s · High-Contrast Streetwear Editorial] Clean urban concrete plaza at golden hour. Subject: Limited-edition matte-white and cobalt running sneaker (@Image1) worn by a sprinter (@Image2) landing decisively on damp pavement. Motion & Beat: [0-4s] 120fps slow-motion sole impact throwing crisp water droplets upward. [4-10s] Seamless whip-pan match cut pulling upward into a confident mid-stride tracking shot. Camera Choreography: Follow kinetic whip-pan pacing from @Video1. Rhythmic Audio: Crisp sneaker grip squeak, water spray foley, punchy trap hi-hat drop synced to @Audio1."
+      }
+    ],
+    "proTips": [
+      "Always state global visual style and lighting at the very start of a Seedance 2.6 prompt so multi-reference assets inherit unified color science.",
+      "Test your @Image1 + @Video1 choreography on Seedance 2.6 Flash first, then switch to 4K Flagship only for winning takes."
+    ]
+  },
+  {
+    "slug": "kling-4-5-45s-multi-shot-drama",
+    "title": "Kling 4.5 45s Multi-Shot Dialogue & Lip-Sync Drama Prompt",
+    "shortName": "Kling 4.5 45s Drama",
+    "category": "Long-Form Narrative",
+    "badge": "Kling 4.5 · 45s Lip-Sync",
+    "recommendedModel": "kling",
+    "url": "https://prompt.aigcultra.com/templates/kling-4-5-45s-multi-shot-drama",
+    "summary": "Direct an entire 30–45s multi-angle dramatic beat inside Kling 4.5 with clear physical stillness constraints, quoted multilingual dialogue, and 480p Draft validation.",
+    "preset": {
+      "model": "kling",
+      "durationSec": 30,
+      "aspectRatio": "16:9",
+      "continuousShot": false,
+      "subject": "A weary traveler (@image1) in a tailored dark charcoal wool trench coat holding a scuffed leather briefcase",
+      "setting": "A quiet European railway platform at blue-hour dusk with glowing warm vintage station lamps, wet cobblestones, and drifting evening mist",
+      "action": "The traveler pauses mid-stride, spots a familiar silhouette across the empty tracks, slowly sets the briefcase down, and exhales a quiet breath in the cold air as a faint relieved smile forms",
+      "camera": "Opens on a wide static establishing frame of the empty platform, cuts at 10s to a smooth slow dolly-in medium shot, finishes at 20s on a tight 85mm close-up holding eye contact",
+      "audio": "Distant low rumble of an approaching evening train, faint station chime, crisp gravel footsteps stopping, traveler whispers in English: 'I almost didn't catch the last train.' No background music",
+      "look": "35mm anamorphic cinema film texture, warm tungsten station lamps contrasting cool blue evening mist; keep the station bench, lampposts, and steel tracks completely stationary",
+      "imageRefs": 2,
+      "videoRefs": 0,
+      "audioRefs": 0,
+      "shots": [
+        {
+          "timeRange": "0–10s",
+          "description": "Wide static establishing shot of the mist-veiled platform as the traveler walks into frame and freezes."
+        },
+        {
+          "timeRange": "10–20s",
+          "description": "Cut to a slow dolly-in medium shot as the traveler sets down the leather briefcase and looks across the tracks."
+        },
+        {
+          "timeRange": "20–30s",
+          "description": "Cut to an 85mm close-up as cold breath rises and the traveler delivers the whispered line with natural lip-sync."
+        }
+      ]
+    },
+    "copyExamples": [
+      {
+        "label": "30s Dusk Platform Multi-Shot Drama (Kling 4.5 Preview)",
+        "model": "kling",
+        "duration": "30s",
+        "prompt": "A weary traveler (@image1) in a dark charcoal wool trench coat stands on a mist-veiled European railway platform at blue-hour dusk. [0-10s] Wide static establishing shot: the traveler walks slowly across wet cobblestones beneath warm vintage lamps, then freezes upon recognizing someone across the tracks. [10-20s] Smooth slow dolly-in medium shot: the traveler lowers their leather briefcase gently onto the stones as mist curls past stationary iron benches. [20-30s] Tight 85mm close-up: subtle breath fogs the cool air as a relieved smile forms and the traveler whispers in English, 'I almost didn't catch the last train.' Audio: distant rumbling train, gentle station bell, crisp footsteps stopping, no background music. 35mm anamorphic lighting, warm amber practicals against cool blue twilight; station benches and tracks remain completely still. (16:9, 30s)."
+      },
+      {
+        "label": "15s 480p Draft Action Choreography Test (Kling 4.5 Draft)",
+        "model": "kling",
+        "duration": "15s",
+        "prompt": "A martial artist (@image1) in a linen training tunic practices a fluid staff spin inside a sunlit wooden courtyard. [0-7s] Low-angle wide tracking shot following rapid footwork as fallen autumn leaves swirl outward from the spinning oak staff. [7-15s] Smooth orbit into a dramatic halt as the staff strikes the flagstone with crisp physical weight and dust settles cleanly. Audio: sharp whoosh of wood cutting air, solid stone thud, rustling courtyard leaves, no music. Natural late-afternoon sunlight; wooden pillars remain rock steady. (16:9, 15s)."
+      }
+    ],
+    "proTips": [
+      "Explicitly state which background props must stay stationary ('station benches and lampposts remain completely still') to tame Kling's kinetic bias.",
+      "Always run your first 2 takes in Kling 4.5's 480p Draft Mode before rendering full 1080p so 30–45s retries stay cheap."
+    ]
+  },
+  {
+    "slug": "minimax-h3-2k-omni-reference-edit",
+    "title": "MiniMax H3 (Hailuo 3.0) 2K Omni-Reference & Edit Prompt",
+    "shortName": "MiniMax H3 2K Omni",
+    "category": "Character & Acting",
+    "badge": "MiniMax H3 · Open 2K",
+    "recommendedModel": "hailuo",
+    "url": "https://prompt.aigcultra.com/templates/minimax-h3-2k-omni-reference-edit",
+    "summary": "Combine MiniMax H3's expressive acting, 12-asset omni-referencing (9 images / 3 videos / 3 audio), and co-generated stereo audio for crisp 2K scenes or local self-hosted pipelines.",
+    "preset": {
+      "model": "hailuo",
+      "durationSec": 10,
+      "aspectRatio": "16:9",
+      "continuousShot": true,
+      "subject": "An expressive young Tokyo ramen chef (@image1) wearing a crisp indigo headband and flour-dusted black apron",
+      "setting": "A vibrant rain-soaked Tokyo side-alley ramen counter at night lit by glowing red paper lanterns and shimmering cyan-magenta neon reflections on wet asphalt",
+      "action": "The chef lifts a steaming bamboo strainer of noodles with intense concentration, flips them cleanly into a ceramic bowl with a triumphant grin, and slides the steaming bowl forward across the polished cedar counter",
+      "camera": "[Slow push-in] medium close-up gliding past rising broth steam toward the chef's expressive grin and the freshly plated bowl",
+      "audio": "Rich stereo sizzling wok hiss, crisp splash of boiling broth, gentle rain pattering on the alley awning, cheerful Japanese greeting: 'Irasshaimase!'",
+      "look": "Crisp 2K (1440p @ 24fps) nocturnal cinema color grade, glistening warm lantern highlights against deep wet alley shadows, natural tactile steam wisps",
+      "imageRefs": 3,
+      "videoRefs": 1,
+      "audioRefs": 1,
+      "shots": []
+    },
+    "copyExamples": [
+      {
+        "label": "10s Rainy Tokyo Ramen Counter Acting Beat (MiniMax H3 2K)",
+        "model": "hailuo",
+        "duration": "10s",
+        "prompt": "[Slow push-in] An expressive young Tokyo ramen chef (@image1) in an indigo headband and black apron works behind a glowing cedar counter in a rain-soaked Tokyo neon alley at night. Motion: Starting with focused eyes, the chef lifts a steaming bamboo strainer, shakes off hot droplets with snappy wrist motion, flips noodles cleanly into a ceramic bowl, breaks into a proud warm grin, and slides the bowl toward the camera. Framing: Medium close-up gliding smoothly through curling steam (16:9). Art Direction: Crisp 2K @ 24fps filmic lighting, warm paper lantern glow against cyan-magenta rain reflections. Stereo Audio: Crisp broth splash, sizzling wok, gentle alley rain on canvas awning, lively greeting 'Irasshaimase!'"
+      },
+      {
+        "label": "8s Instruction-Based Video Restyle Edit (MiniMax H3 Edit Mode)",
+        "model": "hailuo",
+        "duration": "8s",
+        "prompt": "[Locked camera match] Preserve the exact actor choreography, facial expressions, and camera movement from @video1. Edit instruction: Replace the daytime office hallway with a moody rainy Tokyo night alley lit by glowing paper lanterns and wet neon reflections, change the actor's blazer to the indigo chef apron from @image1, and keep hand geometry and lip timing untouched. Stereo Audio: Add gentle outdoor rain ambience and distant street hum while keeping the original spoken voice clear. (16:9, 2K @ 24fps)."
+      }
+    ],
+    "proTips": [
+      "Stay within MiniMax H3's exact 12-asset combined omni-reference cap (max 9 images, 3 video clips, 3 audio files).",
+      "For high-volume SaaS/app prototyping, iterate at 768p on H3 Highspeed before rendering final masters at 2K (1440p @ 24fps)."
+    ]
   }
 ]

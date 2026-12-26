@@ -1,5 +1,199 @@
 [
   {
+    "id": "muse-2",
+    "slug": "meta-muse-video-2",
+    "name": "Meta Muse Video 2",
+    "shortName": "Muse Video 2",
+    "vendor": "Meta",
+    "releaseMonth": "December 2026",
+    "badge": "Dec 16 Launch · 30s Audio",
+    "tagline": "Meta's December 2026 leaderboard-topping 4–30s video generator & editor with native dialogue/SFX/music, 30 multimodal references, and seamless final-frame continuation.",
+    "seoTitle": "Meta Muse Video 2 Prompt Generator & 30s Audio Guide",
+    "seoDescription": "Free 6-part director prompt builder for Meta Muse Video 2 (Dec 2026): 4–30s multi-shot timelines, 20 images + 5 videos + 5 audio refs, native audio, and $0.08/s cost math.",
+    "keywords": [
+      "meta muse video 2 prompt generator",
+      "muse video 2 prompt guide",
+      "muse video 2 examples 2026",
+      "meta muse video 2 native audio",
+      "muse video 2 vs veo 3.1"
+    ],
+    "durationRangeSec": [
+      4,
+      30
+    ],
+    "defaultDurationSec": 12,
+    "maxResolution": "720p @ 24fps",
+    "maxReferences": 30,
+    "referenceBreakdown": "Up to 20 images + 5 reference videos + 5 audio clips (no separate end-frame)",
+    "audioSupport": "Always-on native joint dialogue, sound effects, and background music (cannot always be muted)",
+    "nativeAudioDefault": true,
+    "estCostPerSecUsd": [
+      0.08,
+      0.08
+    ],
+    "apiModelId": "meta/muse-video-2",
+    "speedRating": "Fast ($0.08/s flat)",
+    "strengthSummary": "Top acting & joint audio-video, 30s multi-shot & video editing at $0.08/s",
+    "bestFor": [
+      "Character-driven 10–30s narrative clips where dialogue, foley, and music must lock together",
+      "Natural-language video editing (restyle, swap character/props, alter camera or sound)",
+      "Seamless shot extensions continuing directly from the final frame of an existing clip"
+    ],
+    "promptRules": [
+      "Use Meta's 6-part director sheet: Subject & Location, Action, Camera Movement, Consistency Markers, Timeline Cuts, and Quoted Dialogue/SFX.",
+      "Add explicit consistency markers ('keep the felt texture and yellow scarf consistent throughout') for multi-shot takes or extensions.",
+      "Specify exact timestamps for multi-shot cuts ('At 5 seconds, cut to a tight close-up...') inside 12–30s generations.",
+      "Always define desired sound explicitly (or state 'quiet room tone, soft wind, no music') because Muse Video 2 co-generates audio by default."
+    ],
+    "commonMistakes": [
+      "Leaving audio unspecified and getting unsolicited soundtrack music when you only wanted foley or quiet dialogue.",
+      "Expecting native 4K or separate start+end keyframe locking — Muse Video 2 caps at 720p/24fps and continues from last frames rather than dual keyframe endpoints.",
+      "Forgetting to budget both generated AND input reference video seconds at $0.08/s."
+    ],
+    "faq": [
+      {
+        "question": "What are Meta Muse Video 2's resolution, length, and pricing limits?",
+        "answer": "Muse Video 2 generates 4–30 second clips at 720p / 24fps across 6 aspect ratios (16:9, 9:16, 1:1, 4:3, 3:4, 21:9) with native audio, priced around $0.08 per generated or input second (~$2.40 for a 30s take)."
+      },
+      {
+        "question": "How many multimodal references does Muse Video 2 accept?",
+        "answer": "Muse Video 2 accepts up to 20 reference images, 5 reference videos, and 5 audio clips per generation to lock character identity, motion, and voice/music cues."
+      },
+      {
+        "question": "When should I pick Muse Video 2 vs FLUX 3.1 Video or Veo 3.1?",
+        "answer": "Pick Muse Video 2 for 10–30s character acting, native joint audio, video editing, and flat $0.08/s economics; pick FLUX 3.1 or Veo 3.1 when you strictly need native 4K studio output."
+      }
+    ]
+  },
+  {
+    "id": "kling",
+    "slug": "kling-ai-video",
+    "name": "Kling AI (4.5 / 4.0)",
+    "shortName": "Kling 4.5 / 4.0",
+    "vendor": "Kuaishou",
+    "releaseMonth": "December 2026",
+    "badge": "45s Multi-Shot & Physics",
+    "tagline": "3–45s single-pass multi-shot direction, 480p Draft-to-1080p/4K rendering, up to 10 keyframes, and 18+ language native lip-sync audio.",
+    "seoTitle": "Kling AI Prompt Generator · Video Examples & Shot Planner",
+    "seoDescription": "Build structured 3–45s prompts for Kling 4.5 Preview & Kling 4.0 with multi-shot direction, up to 10 keyframes, native lip-sync audio, and 480p Draft cost math.",
+    "keywords": [
+      "kling 4.5 prompt generator",
+      "kling 4.0 video prompt builder",
+      "kling 4.5 45s multi shot prompt",
+      "kling ai lip sync dialogue prompt",
+      "kling image to video keyframes"
+    ],
+    "durationRangeSec": [
+      3,
+      45
+    ],
+    "defaultDurationSec": 10,
+    "maxResolution": "1080p / 4K HDR (480p Draft)",
+    "maxReferences": 10,
+    "referenceBreakdown": "Up to 10 keyframes + start/end frame & @subject multimodal locks",
+    "audioSupport": "Native stereo audio, SFX, music & precise lip-sync across 18+ languages",
+    "nativeAudioDefault": true,
+    "estCostPerSecUsd": [
+      0.05,
+      0.2
+    ],
+    "apiModelId": "kuaishou/kling-v4.5-preview",
+    "speedRating": "Fast (480p Draft / 4.0 Flash)",
+    "strengthSummary": "45s multi-shot direction, fluid physics & 10-keyframe precision",
+    "bestFor": [
+      "Full 15–45s multi-shot drama scenes with automatic shot-reverse-shot coverage",
+      "High-precision 10-keyframe product reveals, fluid dynamics, and physical action",
+      "Multilingual lip-synced character dialogue tested cheaply in 480p Draft Mode first"
+    ],
+    "promptRules": [
+      "Structure as: Subject + Concrete Physical Action + Setting + Explicit Camera Language + Lighting + Quoted Audio/Dialogue.",
+      "Explicitly anchor static objects ('the marble desk remains completely still') to counter Kling's kinetic bias.",
+      "Use Kling 4.5's 480p Draft Mode or Kling 4.0 Flash to validate framing and camera physics before rendering 1080p/4K.",
+      "Wrap spoken dialogue in quotes and specify language or accent plus negative audio cues ('no background music')."
+    ],
+    "commonMistakes": [
+      "Using vague buzzwords ('cinematic, hyperrealistic') instead of concrete physical weight and camera velocity.",
+      "Giving conflicting camera commands (e.g., dolly in and zoom out at once) inside the same beat.",
+      "Rendering 45s hero takes straight at 1080p without validating blocking on 480p Draft Mode first."
+    ],
+    "faq": [
+      {
+        "question": "What is new in Kling 4.5 Preview compared to Kling 4.0?",
+        "answer": "Kling 4.5 extends single-pass generation from 30s up to 45s with automatic multi-shot camera coverage, supports up to 16,000 tokens of director instructions, adds 18+ language lip-sync audio, and introduces a fast 480p Draft Mode."
+      },
+      {
+        "question": "How many keyframes does Kling 4.0 / 4.5 support?",
+        "answer": "Kling 4.0 and 4.5 support start/end frame locking and multi-keyframe sequencing with up to 10 keyframes per generation workflow."
+      },
+      {
+        "question": "How do I cut iteration costs on long Kling 4.5 takes?",
+        "answer": "Prototype your blocking, pacing, and dialogue timing in 480p Draft Mode or Kling 4.0 Flash before committing full credits to the final 1080p/4K render."
+      }
+    ]
+  },
+  {
+    "id": "seedance-2",
+    "slug": "seedance-2-0",
+    "name": "Seedance 2.6 / 2.5",
+    "shortName": "Seedance 2.6",
+    "vendor": "ByteDance",
+    "releaseMonth": "December 2026",
+    "badge": "4K · 50 Multimodal Refs",
+    "tagline": "4–30s flagship & Flash video generation with native 4K output, up to 50 multimodal @Image/@Video/@Audio references, region editing, and joint audio-video.",
+    "seoTitle": "Seedance 2.6 & 2.5 Prompt Generator (@Image1 / 30s Guide)",
+    "seoDescription": "Write director-grade prompts for ByteDance Seedance 2.6 & 2.5 (Dreamina / BytePlus): 4–30s timed beats, up to 50 @Image/@Video/@Audio tags, 4K & Flash cost math.",
+    "keywords": [
+      "seedance 2.6 prompt generator",
+      "seedance 2.5 prompt guide",
+      "dreamina seedance 2.6 prompts",
+      "seedance @Image1 @Video1 syntax",
+      "bytedance seedance 2.6 flash"
+    ],
+    "durationRangeSec": [
+      4,
+      30
+    ],
+    "defaultDurationSec": 10,
+    "maxResolution": "Native 4K (Flash 1080p)",
+    "maxReferences": 50,
+    "referenceBreakdown": "Up to 50 total (30 images + 10 videos + 10 audio; Flash: 10/5/5)",
+    "audioSupport": "Joint audio-video generation: ambient soundscapes, foley, music & synchronized dialogue",
+    "nativeAudioDefault": true,
+    "estCostPerSecUsd": [
+      0.05,
+      0.14
+    ],
+    "apiModelId": "bytedance/seedance-2.6",
+    "speedRating": "Fast (2.6 Flash) / Flagship",
+    "strengthSummary": "50-asset @Tag control, 4–30s pacing, native 4K & region editing",
+    "bestFor": [
+      "Multi-reference commercial ads binding @Image1 product + @Video1 motion + @Audio1 rhythm",
+      "High-retention 9:16 TikTok & Reels hooks with dynamic speed ramps and whip-pan match cuts",
+      "4–30s continuous narrative takes and localized region edits inside Dreamina"
+    ],
+    "promptRules": [
+      "Place global style, lighting, and aspect ratio up front so characters and settings inherit consistent tone.",
+      "Bind multimodal assets explicitly using @Image1 (identity/product), @Video1 (camera/motion flow), and @Audio1 (voice/beat).",
+      "Break 10–30s clips into whole-second timeline blocks ([0-4s], [4-10s], [10-20s]) with clear camera verbs.",
+      "Prototype multi-reference scenes on Seedance 2.6 Flash (720p/1080p) before rendering the final 4K flagship pass."
+    ],
+    "commonMistakes": [
+      "Uploading conflicting style references (e.g., photorealistic prompt paired with a 3D claymation @Video1 motion ref without specifying style override).",
+      "Omitting explicit @Image1 / @Video1 role assignments when attaching multiple multimodal assets.",
+      "Cramming cluttered backgrounds behind fast whip-pans, reducing edge sharpness."
+    ],
+    "faq": [
+      {
+        "question": "How many reference assets does Seedance 2.6 support?",
+        "answer": "Seedance 2.6 Flagship accepts up to 50 multimodal references per request (up to 30 images, 10 videos, and 10 audio tracks), while Seedance Flash supports up to 10 images, 5 videos, and 5 audio files."
+      },
+      {
+        "question": "How do @Image1, @Video1, and @Audio1 tags work in Seedance 2.6?",
+        "answer": "Assign explicit roles in plain text: use @Image1 to lock character or SKU appearance, @Video1 to transfer camera or actor pacing (stating whether to ignore original background), and @Audio1 to guide voice timbre or beat."
+      }
+    ]
+  },
+  {
     "id": "happywan",
     "slug": "happywan-wan-4",
     "name": "HappyWan (Wan 4.0)",
@@ -62,138 +256,6 @@
       {
         "question": "How many reference assets can Wan 4.0 accept?",
         "answer": "HappyWan (Wan 4.0) supports up to 70 omni-modal reference assets per generation: up to 50 images, 10 video clips, and 10 audio references."
-      }
-    ]
-  },
-  {
-    "id": "flux-3-1",
-    "slug": "flux-3-1-video",
-    "name": "FLUX 3.1 Video",
-    "shortName": "FLUX 3.1 Video",
-    "vendor": "Black Forest Labs",
-    "releaseMonth": "December 2026",
-    "badge": "4K Ultra Fast",
-    "tagline": "Ultra-crisp 4K reference-to-video up to 20s with ~2.4x faster rendering, tight 1–8 asset guidance, and always-on synchronized sound.",
-    "seoTitle": "FLUX 3.1 Video Prompt Generator & 4K Builder",
-    "seoDescription": "Build crisp 4K prompts for FLUX 3.1 Video. Optimize surface physics, 1–8 mixed reference tags, and synchronized foley audio in seconds.",
-    "keywords": [
-      "flux 3.1 video prompt generator",
-      "flux 3.1 video prompt guide",
-      "flux 3.1 4k video prompt",
-      "black forest labs video prompt builder",
-      "flux 3.1 reference to video"
-    ],
-    "durationRangeSec": [
-      5,
-      20
-    ],
-    "defaultDurationSec": 8,
-    "maxResolution": "4K Ultra HD",
-    "maxReferences": 8,
-    "referenceBreakdown": "1 to 8 mixed references (images, video clips, audio)",
-    "audioSupport": "Always-on synchronized ambient foley, sound effects, and speech layer",
-    "nativeAudioDefault": true,
-    "estCostPerSecUsd": [
-      0.08,
-      0.22
-    ],
-    "apiModelId": "bfl/flux-3.1-video",
-    "speedRating": "Very Fast (~2.4×)",
-    "strengthSummary": "Native 4K product clarity, lighting physics & rapid A/B speed",
-    "bestFor": [
-      "4K commercial product shots, luxury textures, and e-commerce demos",
-      "Fast iteration loops (2.4x faster generation speed on 5–15s shots)",
-      "Virtual try-on and strict single-product/character identity lock"
-    ],
-    "promptRules": [
-      "Lead with dense physical interaction details: liquid splash, fabric tension, specular reflection, and surface weight.",
-      "Keep mixed references tight (1–8 total) — prioritize one clean hero shot plus one lighting or garment plate.",
-      "Specify exact framing, focal length, and motion velocity (e.g., 100mm macro orbital slider).",
-      "Always include an explicit Audio block because FLUX 3.1 generates synchronized sound by default."
-    ],
-    "commonMistakes": [
-      "Exceeding 8 mixed references or mixing conflicting lighting plates.",
-      "Relying on vague buzzwords ('epic, ultra realistic') instead of concrete material physics.",
-      "Leaving the audio block blank, causing random studio noise on clean product ads."
-    ],
-    "faq": [
-      {
-        "question": "How is FLUX 3.1 Video prompting different from HappyWan?",
-        "answer": "FLUX 3.1 Video favors concise, physics-dense visual descriptions (surface textures, lighting reflection, motion velocity) paired with 1–8 focused references for 5–20s 4K shots, whereas HappyWan excels at multi-beat narrative scripts up to 45 seconds."
-      },
-      {
-        "question": "Does FLUX 3.1 Video generate audio automatically?",
-        "answer": "Yes. Sound is enabled by default in FLUX 3.1 Video, so explicitly describing foley, room tone, or spoken voice prevents unwanted background noise."
-      },
-      {
-        "question": "What is the maximum reference limit in FLUX 3.1 Video?",
-        "answer": "FLUX 3.1 Video accepts between 1 and 8 mixed references combining images, video clips, and audio tracks."
-      }
-    ]
-  },
-  {
-    "id": "kling",
-    "slug": "kling-ai-video",
-    "name": "Kling AI (2.6 / 3.0)",
-    "shortName": "Kling AI",
-    "vendor": "Kuaishou",
-    "releaseMonth": "2026 Series",
-    "badge": "Physics & Motion",
-    "tagline": "Commercial-grade physical realism, expressive human micro-motion, start/end keyframe control, and Omni character consistency.",
-    "seoTitle": "Kling AI Video Prompt Generator (2.6 / 3.0)",
-    "seoDescription": "Craft precise 5–10s prompts for Kling AI 2.6 & 3.0 with physical motion, start/end keyframes, camera trajectories, and API cost estimates.",
-    "keywords": [
-      "kling ai prompt generator",
-      "kling 3.0 video prompt builder",
-      "kling image to video prompt",
-      "kling camera movement prompts",
-      "kling ai physics prompt"
-    ],
-    "durationRangeSec": [
-      5,
-      10
-    ],
-    "defaultDurationSec": 5,
-    "maxResolution": "1080p / 4K Pro",
-    "maxReferences": 4,
-    "referenceBreakdown": "Start/end keyframes + up to 4 Omni subject/element references",
-    "audioSupport": "Optional native sound effects & voice layer (adds ~30–50% API surcharge)",
-    "nativeAudioDefault": false,
-    "estCostPerSecUsd": [
-      0.05,
-      0.2
-    ],
-    "apiModelId": "kuaishou/kling-v3-pro",
-    "speedRating": "Fast – Moderate",
-    "strengthSummary": "Physical weight, realistic human motion & start/end keyframe lock",
-    "bestFor": [
-      "Action choreography, gravity/fluid/smoke physics, and cinematic B-roll",
-      "Exact start-frame to end-frame morphing and product reveal transitions",
-      "Realistic human gestures, subtle facial expressions, and commercial storytelling"
-    ],
-    "promptRules": [
-      "Structure as: Subject + Concrete Physical Action + Environment + Explicit Camera Trajectory + Lighting.",
-      "Keep 5-second Kling shots focused on ONE primary action arc rather than cramming three unrelated scenes.",
-      "Specify physical weight and inertia (heavy splashes, wind-tossed hair, cloth recoil) where Kling shines.",
-      "Add clean negative constraints mentally by describing exact stability ('stable hands, smooth natural limb motion')."
-    ],
-    "commonMistakes": [
-      "Cramming 4 scene changes into a single 5-second shot, causing warped hands and rushed motion.",
-      "Using abstract emotion words ('feels sad') instead of observable physical cues ('eyes glisten, shoulders drop slowly').",
-      "Forgetting to specify camera speed (slow vs rapid dolly), resulting in overly frantic motion."
-    ],
-    "faq": [
-      {
-        "question": "What prompt length works best for Kling AI 2.6 and 3.0?",
-        "answer": "Focused prompts between 45 and 110 words work best for 5–10s Kling shots. Prioritize concrete subject movement, physical cause-and-effect, and one clean camera trajectory."
-      },
-      {
-        "question": "Should I enable native audio on every Kling generation?",
-        "answer": "Only when you need synced dialogue or custom foley. Turning off audio during early motion tests saves roughly 30–50% on API credits."
-      },
-      {
-        "question": "When should I use Kling instead of FLUX 3.1 Video?",
-        "answer": "Pick Kling when you need exact start-frame-to-end-frame control, complex human body kinematics, or dramatic gravity/fluid physics; pick FLUX 3.1 for 4K studio packaging fidelity and rapid multi-reference product shoots."
       }
     ]
   },
@@ -264,126 +326,192 @@
     ]
   },
   {
-    "id": "seedance-2",
-    "slug": "seedance-2-0",
-    "name": "Seedance 2.0",
-    "shortName": "Seedance 2.0",
-    "vendor": "ByteDance",
-    "releaseMonth": "2026 Series",
-    "badge": "Viral 9:16 Rhythm",
-    "tagline": "Fluid multi-shot camera choreography, kinetic social-video pacing, smooth motion transfer, and native vertical 9:16 framing.",
-    "seoTitle": "Seedance 2.0 Prompt Generator & 9:16 Hook Builder",
-    "seoDescription": "Generate smooth multi-angle transitions, whip-pan match cuts, and rhythmic 9:16 TikTok prompts tailored for ByteDance Seedance 2.0.",
+    "id": "flux-3-1",
+    "slug": "flux-3-1-video",
+    "name": "FLUX 3.1 Video",
+    "shortName": "FLUX 3.1 Video",
+    "vendor": "Black Forest Labs",
+    "releaseMonth": "December 2026",
+    "badge": "4K Ultra Fast",
+    "tagline": "Ultra-crisp 4K reference-to-video up to 20s with ~2.4x faster rendering, tight 1–8 asset guidance, and always-on synchronized sound.",
+    "seoTitle": "FLUX 3.1 Video Prompt Generator & 4K Builder",
+    "seoDescription": "Build crisp 4K prompts for FLUX 3.1 Video. Optimize surface physics, 1–8 mixed reference tags, and synchronized foley audio in seconds.",
     "keywords": [
-      "seedance 2.0 prompt generator",
-      "seedance video prompt builder",
-      "bytedance seedance prompt guide",
-      "seedance 2.0 camera transition prompt",
-      "tiktok ai video prompt seedance"
+      "flux 3.1 video prompt generator",
+      "flux 3.1 video prompt guide",
+      "flux 3.1 4k video prompt",
+      "black forest labs video prompt builder",
+      "flux 3.1 reference to video"
     ],
     "durationRangeSec": [
       5,
-      12
+      20
     ],
     "defaultDurationSec": 8,
-    "maxResolution": "1080p Full HD",
-    "maxReferences": 4,
-    "referenceBreakdown": "1–4 image/motion references for consistent subject & style lock",
-    "audioSupport": "Synchronized beat-aware SFX and rhythmic motion alignment",
+    "maxResolution": "4K Ultra HD",
+    "maxReferences": 8,
+    "referenceBreakdown": "1 to 8 mixed references (images, video clips, audio)",
+    "audioSupport": "Always-on synchronized ambient foley, sound effects, and speech layer",
     "nativeAudioDefault": true,
     "estCostPerSecUsd": [
-      0.05,
-      0.12
+      0.08,
+      0.22
     ],
-    "apiModelId": "bytedance/seedance-2.0",
-    "speedRating": "Fast",
-    "strengthSummary": "Fluid multi-angle transitions & vertical TikTok/Reels hook pacing",
+    "apiModelId": "bfl/flux-3.1-video",
+    "speedRating": "Very Fast (~2.4×)",
+    "strengthSummary": "Native 4K product clarity, lighting physics & rapid A/B speed",
     "bestFor": [
-      "High-retention 9:16 TikTok & Reels hooks with dynamic speed ramps and whip pans",
-      "Multi-shot social storyboards packed cleanly into 8–12 seconds",
-      "Dance choreography, fashion transitions, and energetic lifestyle commercials"
+      "4K commercial product shots, luxury textures, and e-commerce demos",
+      "Fast iteration loops (2.4x faster generation speed on 5–15s shots)",
+      "Virtual try-on and strict single-product/character identity lock"
     ],
     "promptRules": [
-      "Use explicit transition verbs (whip-pan right, match-cut zoom, seamless orbital transition) — Seedance tracks camera rhythm exceptionally well.",
-      "Design specifically for 9:16 vertical composition, placing the subject in the center safe zone.",
-      "Pair visual beats with rhythmic motion tempo (snappy 1-second hook, smooth 3-second reveal, dynamic hero pose).",
-      "Keep backgrounds visually clean during fast pans so subject edges stay razor sharp."
+      "Lead with dense physical interaction details: liquid splash, fabric tension, specular reflection, and surface weight.",
+      "Keep mixed references tight (1–8 total) — prioritize one clean hero shot plus one lighting or garment plate.",
+      "Specify exact framing, focal length, and motion velocity (e.g., 100mm macro orbital slider).",
+      "Always include an explicit Audio block because FLUX 3.1 generates synchronized sound by default."
     ],
     "commonMistakes": [
-      "Describing static tripod scenes that waste Seedance's strongest dynamic camera capability.",
-      "Overloading cluttered backgrounds during fast whip-pans, which causes motion smear.",
-      "Ignoring vertical 9:16 safe-zone framing for TikTok captions and UI buttons."
+      "Exceeding 8 mixed references or mixing conflicting lighting plates.",
+      "Relying on vague buzzwords ('epic, ultra realistic') instead of concrete material physics.",
+      "Leaving the audio block blank, causing random studio noise on clean product ads."
     ],
     "faq": [
       {
-        "question": "What makes Seedance 2.0 stand out for TikTok & Reels creators?",
-        "answer": "Seedance 2.0 excels at energetic multi-shot pacing, smooth whip-pan transitions, and rhythmic body motion at a mid-range API price ($0.05–$0.12/s), making it ideal for viral vertical hooks."
+        "question": "How is FLUX 3.1 Video prompting different from HappyWan?",
+        "answer": "FLUX 3.1 Video favors concise, physics-dense visual descriptions (surface textures, lighting reflection, motion velocity) paired with 1–8 focused references for 5–20s 4K shots, whereas HappyWan excels at multi-beat narrative scripts up to 45 seconds."
       },
       {
-        "question": "Can Seedance 2.0 handle multi-shot cuts inside one 10-second prompt?",
-        "answer": "Yes. Clearly label Shot 1 and Shot 2 with a concrete transition cue (e.g., 'whip-pan match cut into close-up') to preserve subject identity across angles."
+        "question": "Does FLUX 3.1 Video generate audio automatically?",
+        "answer": "Yes. Sound is enabled by default in FLUX 3.1 Video, so explicitly describing foley, room tone, or spoken voice prevents unwanted background noise."
+      },
+      {
+        "question": "What is the maximum reference limit in FLUX 3.1 Video?",
+        "answer": "FLUX 3.1 Video accepts between 1 and 8 mixed references combining images, video clips, and audio tracks."
       }
     ]
   },
   {
     "id": "hailuo",
     "slug": "hailuo-minimax",
-    "name": "Hailuo AI (MiniMax 2.3 / H3)",
-    "shortName": "Hailuo / MiniMax",
+    "name": "MiniMax H3 (Hailuo 3.0)",
+    "shortName": "MiniMax H3",
     "vendor": "MiniMax",
-    "releaseMonth": "2026 Series",
-    "badge": "Acting & Value",
-    "tagline": "Expressive character acting, vivid facial comedy, reliable subject reference locking, and strong cost-per-clip value.",
-    "seoTitle": "Hailuo AI (MiniMax / H3) Video Prompt Generator",
-    "seoDescription": "Free prompt builder for MiniMax Hailuo AI (2.3 & H3). Craft expressive character acting, 2D animation shorts, and comedy meme videos.",
+    "releaseMonth": "December 2026",
+    "badge": "Open-Weight 2K Omni",
+    "tagline": "Open-weight 5–15s omni-modal 2K (1440p @ 24fps) video & stereo audio generator with 12-asset referencing and instruction-based editing.",
+    "seoTitle": "MiniMax H3 (Hailuo 3.0) Prompt Generator & 2K Omni Guide",
+    "seoDescription": "Free prompt builder for MiniMax H3 / Hailuo 3.0: 5–15s 2K video, native stereo audio, 12 omni-references (9 img / 3 vid / 3 aud), and H3 Highspeed cost math.",
     "keywords": [
-      "hailuo ai prompt generator",
-      "minimax h3 video prompt",
-      "hailuo 2.3 prompt guide",
-      "minimax subject reference prompt",
-      "hailuo ai comedy meme prompt"
+      "minimax h3 prompt generator",
+      "hailuo 3.0 video prompt guide",
+      "minimax h3 omni reference prompt",
+      "minimax h3 2k video editing",
+      "hailuo ai comedy anime prompt"
     ],
     "durationRangeSec": [
-      6,
-      10
+      5,
+      15
     ],
-    "defaultDurationSec": 6,
-    "maxResolution": "1080p Full HD",
-    "maxReferences": 3,
-    "referenceBreakdown": "Subject character reference + start/end frame locking",
-    "audioSupport": "Optional synced audio/foley layer or clean silent export for custom TTS/dubbing",
-    "nativeAudioDefault": false,
+    "defaultDurationSec": 8,
+    "maxResolution": "2K (1440p @ 24fps)",
+    "maxReferences": 12,
+    "referenceBreakdown": "Up to 12 total files (9 images + 3 video clips + 3 audio tracks)",
+    "audioSupport": "Co-generated native synchronized stereo audio (dialogue, SFX, room tone)",
+    "nativeAudioDefault": true,
     "estCostPerSecUsd": [
       0.045,
-      0.09
+      0.1
     ],
-    "apiModelId": "minimax/hailuo-2.3",
-    "speedRating": "Fast",
-    "strengthSummary": "Expressive acting, 2D/3D animation fidelity & high-margin pricing",
+    "apiModelId": "minimax/minimax-h3",
+    "speedRating": "Fast (H3 Highspeed / Lite)",
+    "strengthSummary": "Open-weight 2K omni-modal control, expressive acting & low cost",
     "bestFor": [
-      "Expressive character acting, comedy reactions, and family/parenting 2D animation shorts",
-      "Viral pet dance & funny animal meme videos with high emotional clarity",
-      "High-margin indie video apps needing predictable $0.25–$0.50 per 6s clip economics"
+      "Expressive character acting, comedy reactions, and stylized 2D/3D short-drama scenes",
+      "Multi-asset reference anchoring (up to 9 images + 3 videos + 3 audio) and targeted video edits",
+      "High-margin indie video apps using H3 Highspeed / H3 Lite or local self-hosted weights (SGLang/ComfyUI)"
     ],
     "promptRules": [
-      "Describe clear facial micro-acting in sequence: initial expression → reaction beat → punchline gesture.",
-      "Anchor character identity early ('same orange cardigan and short bob hair from @image1') to maximize subject lock.",
-      "Specify exact art medium for stylized clips ('polished 2D cel animation, warm hand-painted watercolor wash') so Hailuo keeps consistent line weight.",
-      "Use explicit camera bracket cues like [Push in], [Truck left], [Static shot] for crisp framing control."
+      "Describe clear facial micro-acting in sequence: initial expression -> reaction beat -> punchline gesture.",
+      "Explicitly map each of your omni-reference inputs (character sheet images, motion video, voice/foley audio) within the 12-file budget.",
+      "Specify exact art medium ('polished 2D cel animation' vs '2K live-action cinema') and never mix contradictory render mediums.",
+      "Use concise camera directives ([Push in], [Truck left], [Static medium shot]) alongside explicit stereo sound cues."
     ],
     "commonMistakes": [
-      "Under-specifying facial transitions, which leads to flat staring instead of Hailuo's signature acting range.",
-      "Mixing photorealistic terms ('35mm DSLR') with anime/2D illustration styles in the same prompt.",
-      "Requesting complex multi-person fights where subjects cross paths repeatedly."
+      "Exceeding the 12-file combined omni-reference cap (9 images / 3 videos / 3 audio).",
+      "Under-specifying facial transitions, wasting MiniMax H3's expressive acting range.",
+      "Mixing photorealistic camera jargon with 2D anime illustration keywords in one take."
     ],
     "faq": [
       {
-        "question": "Why do indie AI video sites love Hailuo (MiniMax) for meme & character tools?",
-        "answer": "Hailuo combines vivid facial/body expressiveness with affordable per-clip pricing (~$0.045–$0.09/s), yielding 65%–80% gross margins on $9.9 credit packs while producing shareable comedic motion."
+        "question": "What are the technical limits of MiniMax H3 (Hailuo 3.0)?",
+        "answer": "MiniMax H3 generates 5–15 second clips at up to 2K resolution (1440p short edge, 24fps) with native stereo audio and up to 12 combined reference files (9 images, 3 videos, 3 audio), plus faster H3 Highspeed/Lite tiers."
       },
       {
-        "question": "Does Hailuo support bracketed camera commands?",
-        "answer": "Yes. Concise camera directives like [Push in], [Pan right], or [Static medium shot] pair reliably with MiniMax Hailuo models."
+        "question": "Can MiniMax H3 edit existing videos as well as generate from scratch?",
+        "answer": "Yes. MiniMax H3 supports instruction-based video editing and reference-to-video motion/style transfer inside a single unified omni-modal context."
+      }
+    ]
+  },
+  {
+    "id": "gemini-omni",
+    "slug": "gemini-omni-video",
+    "name": "Google Gemini Omni",
+    "shortName": "Gemini Omni",
+    "vendor": "Google DeepMind",
+    "releaseMonth": "December 2026",
+    "badge": "Conversational Multi-Shot",
+    "tagline": "Google DeepMind's conversational multimodal video model: generate from text, images, or a single style frame, then refine across turns from 360p draft up to 4K.",
+    "seoTitle": "Google Gemini Omni Video Prompt Generator & Multi-Turn Guide",
+    "seoDescription": "Structure prompts for Google Gemini Omni / Omni Flash: 3–15s clips, 360p-to-4K upscaling, up to 6 reference images, native audio, and iterative conversational edits.",
+    "keywords": [
+      "google gemini omni video prompt",
+      "gemini omni flash video prompts",
+      "gemini omni multi shot refinement",
+      "gemini omni vs veo 3.1",
+      "google flow gemini omni prompt"
+    ],
+    "durationRangeSec": [
+      3,
+      15
+    ],
+    "defaultDurationSec": 8,
+    "maxResolution": "360p / 720p / 1080p / 4K",
+    "maxReferences": 6,
+    "referenceBreakdown": "Up to 6 reference images + video/audio context for multi-turn refinement",
+    "audioSupport": "Synchronized native audio generated alongside video across iterative edits",
+    "nativeAudioDefault": true,
+    "estCostPerSecUsd": [
+      0.1,
+      0.3
+    ],
+    "apiModelId": "google/gemini-omni-flash",
+    "speedRating": "Very Fast (360p/720p draft)",
+    "strengthSummary": "Conversational turn-by-turn refinement, deep world logic & 4K scaling",
+    "bestFor": [
+      "Iterative director workflows: generate a fast 360p/720p draft, refine lighting/camera in chat, then upscale to 1080p/4K",
+      "Multi-shot visual continuity anchored to a single style frame or up to 6 reference images",
+      "Complex physical world logic and semantic accuracy inside Google Flow, Gemini API, and Adobe Firefly"
+    ],
+    "promptRules": [
+      "Start with a crisp anchor brief (Subject, Action, Camera, Style Frame reference, and Audio) in Turn 1, then request targeted single-variable changes in follow-up turns.",
+      "Keep initial drafts at 360p or 720p to lock choreography and semantic world accuracy cheaply before upscaling to 1080p/4K.",
+      "Explicitly state what must stay locked across iterative turns ('keep the subject's outfit and camera path identical; shift lighting to golden hour').",
+      "Stay within 6 reference images and describe each image's exact role cleanly."
+    ],
+    "commonMistakes": [
+      "Rewriting the entire prompt from scratch on every revision instead of giving targeted conversational edit deltas.",
+      "Rendering directly at 4K on the first draft before verifying world logic and framing.",
+      "Attaching more than 6 reference images or leaving reference roles ambiguous."
+    ],
+    "faq": [
+      {
+        "question": "How is Google Gemini Omni different from Google Veo 3.1?",
+        "answer": "Veo 3.1 focuses on single-pass 4–8s cinematic takes with flagship dialogue acoustics, whereas Gemini Omni is built for 3–15s conversational multi-turn generation, editing, extension, and draft-to-4K scaling with up to 6 reference images."
+      },
+      {
+        "question": "Where can creators run Gemini Omni prompts?",
+        "answer": "Gemini Omni is accessible via the Gemini API, Google AI Studio, Google Cloud Vertex AI, Google Flow, Vids, and partner ecosystems like Adobe Firefly."
       }
     ]
   }

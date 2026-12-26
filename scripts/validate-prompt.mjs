@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency pre-flight validator & cost estimator for 6 AI video models.
+ * Zero-dependency pre-flight validator & cost estimator for 8 AI video models.
  * Data synced with https://prompt.aigcultra.com
  *
  * Usage:
@@ -72,6 +72,16 @@ function checkModel(spec, args) {
   if (spec.id === "happywan" && (args.images > 50 || args.videos > 10 || args.audioRefs > 10)) {
     issues.push(
       `[ERROR] HappyWan per-modality caps are 50 images, 10 videos, 10 audio tracks.`
+    );
+  }
+  if (spec.id === "muse-2" && (args.images > 20 || args.videos > 5 || args.audioRefs > 5)) {
+    issues.push(
+      `[ERROR] Meta Muse Video 2 per-modality caps are 20 images, 5 videos, 5 audio tracks.`
+    );
+  }
+  if (spec.id === "hailuo" && (args.images > 9 || args.videos > 3 || args.audioRefs > 3)) {
+    issues.push(
+      `[ERROR] MiniMax H3 per-modality caps are 9 images, 3 videos, 3 audio tracks.`
     );
   }
   if (spec.nativeAudioDefault && !args.audio) {
@@ -150,7 +160,7 @@ if (args.compare) {
         r.retry3x + (r.issues.some(i => i.startsWith("[ERROR]")) ? "  CHECK SETTINGS" : "")
     );
   }
-  console.log("\nInteractive 6-model converter: https://prompt.aigcultra.com/converter\n");
+  console.log("\nInteractive 8-model converter: https://prompt.aigcultra.com/converter\n");
   process.exit(0);
 }
 
